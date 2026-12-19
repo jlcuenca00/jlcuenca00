@@ -42,3 +42,15 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Verified that relative image targets exist and local SVGs contain no script tags or external font references.
 - The preview is a static artwork proof, not a screenshot of the complete README on GitHub.
 - GitHub rendering, external badge availability, and mobile rendering have not been tested on the published profile. No GitHub write was performed.
+
+## 2026-12-19 — Personal revision
+
+- User rejected the coordinated acid-green design as looking AI-made and accepted a personal sketchbook direction.
+- Replaced oversized branding, generic slogans, badges, and repeated cards with a modest Caveat name graphic, casual copy, native text, and real visuals.
+- The handwriting-style lettering is a typeface, not a simulation of Jake's own handwriting. Convert it to vector outlines for reliable rendering without font requests.
+- Use the unmodified photography hero image referenced by photography/index.html at https://live.staticflickr.com/65535/55044685184_893a6b55e6_b.jpg. Downloaded and visually inspected it: a discarded television by a fence. Do not invent a title, capture location, or camera metadata.
+- Use unmodified budget-tracker/docs/audit-preview-390-light.png, downloaded and visually inspected. Label it as an earlier interface preview; do not imply it is today's build.
+- The DAR screenshot in the portfolio contains older denied/released language, so omit it. No COTW screenshot was present in the repository tree, so do not invent one.
+- Maintain truthful project descriptions and COTW fork attribution.
+- Include meaningful alt text and native descriptions. Float images right with modest sizes; clear floats before subsequent sections.
+- Local HTML preview approximates the README layout, without claiming exact GitHub rendering. No GitHub write performed.

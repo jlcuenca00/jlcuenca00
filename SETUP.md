@@ -1,7 +1,7 @@
-# Add to your profile
+# Profile maintenance
 
-Upload README.md and the assets folder to jlcuenca00/jlcuenca00, preserving their names. The profile needs only hello.svg, photo.jpg, and budget.png in assets.
+The profile is maintained directly in jlcuenca00/jlcuenca00. Edit README.md and its assets together, and record design decisions in DECISIONS.md.
 
-The photo is the existing hero image in your photography portfolio. The budget image is an earlier repository preview, labelled as such. Neither image was altered. The handwriting is the Caveat typeface, converted to SVG outlines; it is not Jake's actual handwriting.
+The photo is the existing photography portfolio hero image. The budget image is an earlier repository preview, labelled as such. Neither image was altered. The lettering combines Caveat with Playfair Display italic, converted to SVG paths.
 
-Open preview.html for a local approximation. GitHub sets its own text styling and spacing, so the preview is not a GitHub screenshot. No GitHub publication was performed.
+preview.html approximates the README layout. GitHub controls final styling and spacing. build_header.py is the editable source for assets/hello.svg and requires matplotlib and the fonts at the paths specified in the script.

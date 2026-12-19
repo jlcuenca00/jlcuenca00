@@ -1,48 +1,77 @@
-<img align="right" src="assets/photo.jpg" width="170" alt="An old television beside a fence — a frame from my photography portfolio." />
+<img align="right" src="assets/photo.jpg" width="145" alt="An old television beside a fence, from my photography portfolio." />
 
-<img src="assets/hello.svg" width="380" alt="hey, i'm jake." />
+<img src="assets/hello.svg" width="400" alt="Hello there, I'm Jake Cuenca." />
 
-I make apps, take photos, and make films.
+**IT student. Developer. Photographer & filmmaker.**
 
-I'm an IT student at Asian College in Dumaguete, Philippines. Most of my projects start with something I want to use myself. I tend to spend a little too long moving buttons around until they feel right.
+Based in Dumaguete, Philippines, studying at Asian College. I build web systems, mobile apps, and the occasional game companion. I care about the small details that make something easier to use.
 
-[my portfolio](https://jlcuenca00.github.io) · [photos & films](https://jlcuenca00.github.io/photography/) · [email me](mailto:cuencajakekevin@gmail.com)
-
-<br clear="all" />
-<br>
-
-### things i've been working on
-
-<img align="right" src="assets/budget.png" width="155" alt="Earlier Budget Tracker interface preview: amount entry, wallet selector, quick parking expense, and numeric keypad." />
-
-**[Budget Tracker](https://github.com/jlcuenca00/budget-tracker)**
-
-I wanted a money tracker I'd actually keep using. So I'm making one with a big keypad, quick expenses, and multiple wallets. The goal is to get an expense recorded before it becomes a chore.
-
-`Flutter` `Dart` `Drift` `Riverpod`
-
-<sub>The image is an earlier interface preview from the repository.</sub>
+[Portfolio ↗](https://jlcuenca00.github.io) &nbsp;·&nbsp; [Photography & film ↗](https://jlcuenca00.github.io/photography/) &nbsp;·&nbsp; [Email ↗](mailto:cuencajakekevin@gmail.com)
 
 <br clear="all" />
-
-**[DAR-LTCMS](https://github.com/jlcuenca00/DAR-LTCMS)**
-
-My capstone project: a land transfer clearance and monitoring system for DAR Negros Oriental. Applications, compliance requests, records, and parcel maps in one place.
-
-`Laravel` `PHP` `PostgreSQL` `Leaflet`
-
-<br>
-
-**[COTW Live Tracker](https://github.com/jlcuenca00/cotw-live-tracker)**
-
-A game-related side project. I'm working on a fork of a Windows companion for *theHunter: Call of the Wild*, with live animal tracking, reserve maps, and population filters.
-
-`C#` `.NET` `WPF`
 
 ---
 
-### when i'm not coding
+### Currently building
 
-Probably taking photos, editing a video, making graphics, or playing something. My photography and film work lives [over here](https://jlcuenca00.github.io/photography/).
+<table>
+<tr>
+<td width="70%" valign="middle">
 
-<sub>Thanks for dropping by. — Jake</sub>
+#### [Budget Tracker ↗](https://github.com/jlcuenca00/budget-tracker)
+
+I wanted a money tracker I'd keep using, so I'm building one.
+
+A big keypad, quick expenses, and multiple wallets, with everything stored locally. I'm spending a lot of time getting the everyday interactions right.
+
+**Android first · Local storage**
+
+<sub>Flutter / Dart / Drift / Riverpod</sub>
+
+</td>
+<td width="30%" align="center" valign="middle">
+<img src="assets/budget.png" width="165" alt="Earlier Budget Tracker interface showing its amount entry and numeric keypad." />
+<br>
+<sub>Earlier interface preview</sub>
+</td>
+</tr>
+</table>
+
+### Also on my GitHub
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### [DAR-LTCMS ↗](https://github.com/jlcuenca00/DAR-LTCMS)
+
+<sub>CAPSTONE · WEB APPLICATION</sub>
+
+Land transfer clearance and monitoring for DAR Negros Oriental. Application workflows, compliance requests, audit trails, and parcel maps.
+
+<sub>Laravel / PHP / PostgreSQL / Leaflet</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### [COTW Live Tracker ↗](https://github.com/jlcuenca00/cotw-live-tracker)
+
+<sub>SIDE PROJECT · WINDOWS · FORK</sub>
+
+My work on a companion for *theHunter: Call of the Wild*: live animal tracking, reserve maps, and population filters.
+
+<sub>C# / .NET / WPF</sub>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+### A little outside the code
+
+I also take photos, make films, and design graphics. The photo at the top is a frame from my portfolio. You can find more of that work on [the creative side of my site ↗](https://jlcuenca00.github.io/photography/).
+
+---
+
+<sub>Dumaguete, Philippines &nbsp; / &nbsp; [cuencajakekevin@gmail.com](mailto:cuencajakekevin@gmail.com)</sub>

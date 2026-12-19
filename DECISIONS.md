@@ -54,3 +54,18 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Maintain truthful project descriptions and COTW fork attribution.
 - Include meaningful alt text and native descriptions. Float images right with modest sizes; clear floats before subsequent sections.
 - Local HTML preview approximates the README layout, without claiming exact GitHub rendering. No GitHub write performed.
+
+## 2026-12-19 — Polish pass
+
+- Reduce the introduction photo to 145px and replace the broad handwriting graphic with a small Caveat greeting and Playfair Display italic name. Both use the same muted terracotta tone; glyphs are outlined in SVG.
+- Tighten the introduction, remove self-deprecating filler, and retain a natural first-person project description.
+- Make Budget Tracker the current featured project with an aligned text-and-image table; label its earlier preview clearly.
+- Place the capstone and desktop fork in equal secondary columns with consistent label, description, and technology ordering. On narrow screens the columns remain side by side and may wrap; use short copy and native text to limit crowding.
+- Use native GitHub headings, links, and table layout so the published design does not depend on custom CSS. The standalone preview uses approximate GitHub typography and borders; exact live rendering has not been verified.
+- Preserve the user's real photo without cropping, recoloring, or adding fabricated details.
+- Validate relative image references, balanced tables/cells, SVG XML, and the final ZIP file integrity.
+
+## 2026-12-19 — Direct GitHub updates
+
+- User authorized publishing the current design to jlcuenca00/jlcuenca00 and requested direct repository updates for subsequent changes in this conversation.
+- Publish the current README, lettering, source, preview, and instructions together. Retain unrelated existing files. Update main using an expected-head check without force.

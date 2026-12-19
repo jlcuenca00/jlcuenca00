@@ -1,49 +1,77 @@
-<div align="center">
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Jake Cuenca — Code with purpose. Create with an eye for detail. IT student in Dumaguete, Philippines. Software, design, and film." />
+</p>
 
-# Jake Cuenca
-
-### Software · Design · Visual Storytelling
-
-I build tools for real workflows—and care about how they feel to use.
-
-[Portfolio](https://jlcuenca00.github.io) &nbsp; / &nbsp; [Email](mailto:cuencajakekevin@gmail.com) &nbsp; / &nbsp; [Projects](https://github.com/jlcuenca00?tab=repositories)
-
-<br>
-
-![PHP](https://img.shields.io/badge/PHP-18181B?style=flat-square&logo=php&logoColor=A5B4FC)
-![Laravel](https://img.shields.io/badge/Laravel-18181B?style=flat-square&logo=laravel&logoColor=FF6B6B)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=93C5FD)
-![Flutter](https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=67E8F9)
-![Dart](https://img.shields.io/badge/Dart-18181B?style=flat-square&logo=dart&logoColor=67E8F9)
-
-</div>
-
----
-
-### A little about me
-
-I'm an IT student at Asian College in Dumaguete, Philippines, with an interest in useful software, thoughtful interfaces, and creative work.
-
-My projects range from land clearance workflows to personal finance and game companion tools. I like taking something complicated and making it easier to use. Outside development, I shoot photos, make films, and work on graphics.
-
-### Selected work
-
-| Project | What I'm building |
-| :--- | :--- |
-| **[DAR-LTCMS](https://github.com/jlcuenca00/DAR-LTCMS)** | A capstone system for land transfer clearance processing and monitoring at DAR Negros Oriental. Application workflows, compliance requests, audit trails, and parcel maps. **Laravel · PostgreSQL · Leaflet** |
-| **[Budget Tracker](https://github.com/jlcuenca00/budget-tracker)** | An Android-first money tracker focused on fast entry and local storage. Multiple wallets, split transactions, and a quieter interface. **Flutter · Dart · Drift · Riverpod** |
-| **[COTW Live Tracker](https://github.com/jlcuenca00/cotw-live-tracker)** | My work on a fork of a Windows companion for *theHunter: Call of the Wild*, with live animal tracking, reserve maps, and population filters. **C# · .NET · WPF** |
-
-### What I care about
-
-- **Useful first.** Build around an actual problem and the people dealing with it.
-- **Details matter.** Readable text, clear feedback, and fewer unnecessary steps.
-- **Keep improving.** Test the workflow, find the friction, and refine it.
+<p align="center">
+  <a href="https://jlcuenca00.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-CAEF79?style=for-the-badge&logo=googlechrome&logoColor=141713" alt="Visit my portfolio" /></a>
+  &nbsp;
+  <a href="mailto:cuencajakekevin@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-F3F0E7?style=for-the-badge&logo=gmail&logoColor=141713" alt="Email Jake" /></a>
+  &nbsp;
+  <a href="https://github.com/jlcuenca00?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_CODE-292F25?style=for-the-badge&logo=github&logoColor=CAEF79" alt="Explore my repositories" /></a>
+</p>
 
 <br>
 
-<div align="center">
+## A developer with a creative side.
 
-<sub>Usually building something. Sometimes behind a camera.</sub>
+I'm **Jake**, an IT student at **Asian College in Dumaguete, Philippines**. I build practical software and spend a lot of time thinking about the details: how an interface reads, how an interaction feels, and how many steps it takes to get something done.
 
-</div>
+My work moves between **web systems, mobile apps, and desktop tools**. Away from code, you'll find me making films, taking photos, or designing graphics.
+
+<br>
+
+## Selected builds
+
+<a href="https://github.com/jlcuenca00/DAR-LTCMS">
+  <img src="assets/dar.svg" width="100%" alt="01 — DAR-LTCMS. A Laravel, PostgreSQL, and Leaflet capstone project." />
+</a>
+
+Land transfer clearance processing and monitoring for **DAR Negros Oriental**. Built around application workflows, compliance requests, audit trails, and parcel maps.
+
+[Explore the project ↗](https://github.com/jlcuenca00/DAR-LTCMS)
+
+<br>
+
+<a href="https://github.com/jlcuenca00/budget-tracker">
+  <img src="assets/budget.svg" width="100%" alt="02 — Budget Tracker. An Android-first Flutter app using Dart, Drift, and Riverpod." />
+</a>
+
+A personal money tracker built around **fast entry and local storage**. Multiple wallets, split transactions, and an interface that keeps the everyday actions close.
+
+[Explore the project ↗](https://github.com/jlcuenca00/budget-tracker)
+
+<br>
+
+<a href="https://github.com/jlcuenca00/cotw-live-tracker">
+  <img src="assets/cotw.svg" width="100%" alt="03 — COTW Live Tracker. Work on a C#/.NET/WPF Windows companion app fork." />
+</a>
+
+My work on a fork of a Windows companion for **theHunter: Call of the Wild**. Live animal tracking, reserve maps, and population filters in a desktop interface.
+
+[Explore the project ↗](https://github.com/jlcuenca00/cotw-live-tracker)
+
+<br>
+
+## My toolkit
+
+**Web & data**
+
+![PHP](https://img.shields.io/badge/PHP-292F25?style=for-the-badge&logo=php&logoColor=CAEF79)
+![Laravel](https://img.shields.io/badge/Laravel-292F25?style=for-the-badge&logo=laravel&logoColor=CAEF79)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-292F25?style=for-the-badge&logo=postgresql&logoColor=CAEF79)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-292F25?style=for-the-badge&logo=tailwindcss&logoColor=CAEF79)
+
+**Mobile & desktop**
+
+![Flutter](https://img.shields.io/badge/Flutter-292F25?style=for-the-badge&logo=flutter&logoColor=CAEF79)
+![Dart](https://img.shields.io/badge/Dart-292F25?style=for-the-badge&logo=dart&logoColor=CAEF79)
+![C Sharp](https://img.shields.io/badge/C%23-292F25?style=for-the-badge&logoColor=CAEF79)
+![.NET](https://img.shields.io/badge/.NET-292F25?style=for-the-badge&logo=dotnet&logoColor=CAEF79)
+
+<br>
+
+<img src="assets/footer.svg" width="100%" alt="Also behind a camera. Photography, filmmaking, and graphic design." />
+
+<p align="center">
+  <sub>Have something in mind? <a href="mailto:cuencajakekevin@gmail.com">Let's talk.</a></sub>
+</p>

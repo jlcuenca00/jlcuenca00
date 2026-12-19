@@ -1,0 +1,44 @@
+# Profile README decision log
+
+## 2026-12-19 — Visual redesign
+
+Problem: the first draft used standard Markdown headings and small badges, with too little visual identity.
+
+### Research
+
+Read the profile README sources of seven developers through the GitHub connector:
+
+| Profile | Design input |
+| --- | --- |
+| https://github.com/anuraghazra/anuraghazra | Custom hero image, technology marks, and featured project cards |
+| https://github.com/DenverCoder1/DenverCoder1 | Branded header, typing graphic, coordinated social links, and project sections |
+| https://github.com/simonw/simonw | Concrete project-first content and clear information hierarchy |
+| https://github.com/abhisheknaiidu/abhisheknaiidu | Personal voice and grouped activity information |
+| https://github.com/rajput2107/rajput2107 | Visual personality, illustration, and technology grouping |
+| https://github.com/BrunnerLivio/BrunnerLivio | Coherent retro theme and bespoke graphic lettering |
+| https://github.com/kautukkundan/kautukkundan | Direct current-work positioning and clear contact links |
+
+Also examined the curated gallery at https://github.com/abhisheknaiidu/awesome-github-profile-readme. This is a varied inspiration sample, not a ranking of the most popular developers. sindresorhus/sindresorhus/README.md returned 404 and was excluded. These observations are based on repository source, not visual screenshots of all profiles.
+
+GitHub's rendering pipeline removes inline styles and script tags: https://github.com/github/markup. A README is not a fully styled webpage.
+
+### Decisions
+
+- Give Jake a coherent charcoal, warm-white, and acid-green identity connecting software with visual arts.
+- Use original Space Grotesk vector lettering in the hero, project cards, and footer. Convert glyphs to SVG paths so the font does not depend on remote font loading or fonts installed on the viewer's device.
+- Use matching original parcel, finance, and radar symbols to distinguish projects. These are decorative symbols, not application screenshots or data charts.
+- Keep project descriptions as native text, with meaningful alt text for image content.
+- Stack project graphics vertically rather than placing dense three-column cards on narrow screens. SVGs scale to available width; small image labels become smaller on phones, while the native descriptions remain readable.
+- Use a consistent set of larger badges for contact links and grouped technology lists.
+- Borrow layout principles without copying another developer's artwork, biography, or achievements.
+- Keep COTW fork attribution and avoid claiming planned Budget Tracker features are complete.
+- Omit automated stats and novelty widgets in this version; focus the visual design on Jake's actual work. No secrets or workflows are required.
+- Deliver a ZIP with README.md and assets together because a standalone Markdown file would leave relative images missing.
+
+### Validation and limitations
+
+- Generated five SVG assets and parsed all five as XML.
+- Visually inspected the composite PNG proof for clipping, spacing, and typography.
+- Verified that relative image targets exist and local SVGs contain no script tags or external font references.
+- The preview is a static artwork proof, not a screenshot of the complete README on GitHub.
+- GitHub rendering, external badge availability, and mobile rendering have not been tested on the published profile. No GitHub write was performed.

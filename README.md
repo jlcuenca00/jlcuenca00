@@ -5,6 +5,8 @@
 
 <p align="center">
   <img src="assets/github-user-contribution.svg" width="100%" alt="Animated snake moving through a contribution-style grid." />
+  <br />
+  <em>generated with <a href="https://github.com/Platane/snk">Platane/snk</a></em>
 </p>
 
 <p align="center">

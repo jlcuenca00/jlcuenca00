@@ -145,3 +145,9 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Store light/dark badge SVGs locally; use comma-free source paths and individual alt/title text. Preserve the previous dark-mode URL fix and the upstream Skill Icons MIT attribution.
 - Preserve order: hero, snake, labeled stack, links. Keep projects in pinned repositories.
 - Validation: parsed all 16 SVGs, checked eight visible text labels per theme, and verified the README contains eight badges without changing banner/snake/link sections.
+
+
+## 2026-12-24 — Snake attribution
+
+- User requested the italic credit “generated with Platane/snk” directly under the uploaded SVG, linking to https://github.com/Platane/snk.
+- Add an em element and native hyperlink immediately after the snake image within its centered paragraph. Keep all eight labeled technology badges below the attribution.

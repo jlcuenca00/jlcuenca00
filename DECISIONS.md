@@ -102,3 +102,13 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Validation: both SVGs parsed as XML; verified local image targets and that README has no project tables or descriptions. Live browser checks are recorded after rendering.
 
 - Browser validation: GitHub-rendered desktop light README showed the complete hero and three links, with no project sections. Observed changing typed text and the completed game-development label with its caret. Dark/reduced-motion behavior and mobile artwork were checked in source but not visually exercised.
+
+
+## 2026-12-24 — Compact technology icon row
+
+- User requested a line of technology icons beneath the hero. Add one centered 360px row while keeping project descriptions out of the README.
+- Include PHP, Laravel, PostgreSQL, Flutter, Dart, C#, .NET, and Godot, drawn from the user's inspected project stacks. Do not add unrelated logos or claim proficiency ratings.
+- Use Skill Icons' documented icon IDs, perline=8, and separate light/dark theme URLs selected with picture. Keep the banner neutral; brand colors appear only in the small icons.
+- Add descriptive alt and title text. The single row scales down with GitHub's responsive image styling.
+- Trade-off: this small icon row depends on skillicons.dev; the hero remains self-contained. No Actions, tokens, or scheduled processes added.
+- Keep native links below the icons. Update main with an expected-head check and verify the written README.

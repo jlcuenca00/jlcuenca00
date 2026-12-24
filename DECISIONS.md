@@ -112,3 +112,13 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Add descriptive alt and title text. The single row scales down with GitHub's responsive image styling.
 - Trade-off: this small icon row depends on skillicons.dev; the hero remains self-contained. No Actions, tokens, or scheduled processes added.
 - Keep native links below the icons. Update main with an expected-head check and verify the written README.
+
+
+## 2026-12-24 — Uploaded contribution snake
+
+- User supplied github-user-contribution.svg and requested adding it to the profile.
+- Inspected the actual upload: 880×192 SVG, generated with Platane/snk, with a 36.5-second CSS animation and a purple snake. No script, foreignObject, or external image references were present.
+- Commit the original SVG unchanged as assets/github-user-contribution.svg. Place it below the native link row as a footer, keeping the hero and stack icons together.
+- Use descriptive alt text without asserting the uploaded grid is verified current account data.
+- The upload is a fixed contribution snapshot with a looping animation. No automatic data refresh, workflow, or credential changes are part of this request.
+- Preserve the existing README content and record the addition in this decision log. Validate the published README and uploaded blob through readback.

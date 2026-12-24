@@ -17,3 +17,7 @@
   &nbsp; · &nbsp;
   <a href="mailto:cuencajakekevin@gmail.com">Email</a>
 </p>
+
+<p align="center">
+  <img src="assets/github-user-contribution.svg" width="100%" alt="Animated snake moving through a contribution-style grid." />
+</p>

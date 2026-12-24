@@ -173,3 +173,13 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 | C# | https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/overview |
 | .NET | https://learn.microsoft.com/en-us/dotnet/core/introduction |
 | Godot | https://docs.godotengine.org/en/stable/about/introduction.html |
+
+
+## 2026-12-24 — Credit and footer typography correction
+
+- User clarified that the requested font changes included the native snake attribution and bottom links; the previous change had styled only the badge labels.
+- Replace those visible strings with small SVG text assets using outlined Space Grotesk. Use 12.5px regular lettering with a 10-degree italic skew for the credit, and 15px bold lettering for Portfolio, Photos & films, and Email.
+- Keep each link as a native HTML anchor wrapping its image, with meaningful alt text and titles. Keep the exact attribution wording and Platane/snk destination. Preserve all eight stack links, the banner, and uploaded snake.
+- Generate the five text assets with scripts/build_text_links.py. Light/dark colors remain the GitHub-like blue and muted gray; no remote font service is required.
+- User also requested stack links open separately from GitHub. GitHub README rendering does not support forcing target=_blank; do not add a misleading attribute or JavaScript workaround. Explain Ctrl/middle-click behavior. Source: https://github.com/orgs/community/discussions/38634 .
+- Validation: parsed all five new SVGs and checked outlined glyphs. Confirmed the native URLs and eight existing badge anchors remain unchanged. This change does not claim to force new windows.

@@ -6,7 +6,7 @@
 <p align="center">
   <img src="assets/github-user-contribution.svg" width="100%" alt="Animated snake moving through a contribution-style grid." />
   <br />
-  <em>generated with <a href="https://github.com/Platane/snk">Platane/snk</a></em>
+  <em><img src="assets/text/credit-prefix.svg" width="106" height="24" alt="generated with" /> <a href="https://github.com/Platane/snk" title="Platane/snk — contribution snake generator"><img src="assets/text/credit-link.svg" width="85" height="24" alt="Platane/snk" /></a></em>
 </p>
 
 <p align="center">
@@ -21,9 +21,9 @@
 </p>
 
 <p align="center">
-  <a href="https://jlcuenca00.github.io">Portfolio</a>
+  <a href="https://jlcuenca00.github.io" title="My development and creative portfolio"><img src="assets/text/portfolio.svg" width="68" height="24" alt="Portfolio" /></a>
   &nbsp; · &nbsp;
-  <a href="https://jlcuenca00.github.io/photography/">Photos &amp; films</a>
+  <a href="https://jlcuenca00.github.io/photography/" title="My photography and films"><img src="assets/text/creative.svg" width="107" height="24" alt="Photos &amp; films" /></a>
   &nbsp; · &nbsp;
-  <a href="mailto:cuencajakekevin@gmail.com">Email</a>
+  <a href="mailto:cuencajakekevin@gmail.com" title="Email Jake"><img src="assets/text/email.svg" width="41" height="24" alt="Email" /></a>
 </p>

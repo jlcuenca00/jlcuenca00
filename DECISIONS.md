@@ -69,3 +69,17 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 
 - User authorized publishing the current design to jlcuenca00/jlcuenca00 and requested direct repository updates for subsequent changes in this conversation.
 - Publish the current README, lettering, source, preview, and instructions together. Retain unrelated existing files. Update main using an expected-head check without force.
+
+
+## 2026-12-24 — Animated workbench redesign
+
+- User requested a redesign inspired by animated profile references; direct GitHub publishing remains authorized.
+- Keep a personal, editorial direction with muted terracotta, sage, and paper/charcoal palettes. Avoid repeating the earlier rejected neon-card design.
+- Add an original 15-second workbench animation: software snippet, camera focus frame, film-edit timeline. Keep the name stationary and the project content as native text.
+- Add one slow timeline accent above selected work. Limit movement to these two SVGs instead of animating every project.
+- These are decorative loops, not live GitHub stats or project-status feeds. No API keys, hosted animation service, JavaScript, or Actions permissions are required.
+- Generate lettering as paths from Playfair Display, Caveat, Space Grotesk, and DejaVu Sans Mono so it does not depend on remote fonts. Commit the generator for maintenance.
+- Add light/dark SVG palettes and CSS prefers-reduced-motion fallbacks. Reduced motion shows the complete subtitle and static code scene.
+- Reviewed current project README files. Rename the featured project to Money Tracker, matching its current repository README, and mention its implemented daily budgets. Keep COTW fork attribution and label the retained screenshot as an earlier preview.
+- Keep the unaltered real photograph in the creative section. Leave unrelated existing repository files intact.
+- Validation: SVG XML parsing, balanced Markdown HTML, local asset references against the existing tree, and a GitHub readback after publishing. Browser observations, if completed, are recorded separately below.

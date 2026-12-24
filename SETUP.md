@@ -1,19 +1,13 @@
 # Profile maintenance
 
-This profile is maintained directly in jlcuenca00/jlcuenca00. Change README.md and its assets together, and append design decisions to DECISIONS.md.
+The README intentionally contains only an animated hero and a native link row. Projects belong in GitHub's pinned repository section.
 
-## Animated artwork
+- assets/hero.svg: desktop version, 960 × 292.
+- assets/hero-mobile.svg: compact version, 440 × 240, selected below 600px.
+- scripts/build_hero.py: reproducible generator. Requires Python, matplotlib, and Space Grotesk Bold / DejaVu Sans Mono at the font paths in FONTS.
 
-- assets/intro-animated.svg: original 15-second sequence with code, a camera viewfinder, and a film timeline. The name is static; a secondary line types in.
-- assets/work-animated.svg: original slow-moving timeline accent.
-- scripts/build_profile_art.py: reproducible generator; requires Python, matplotlib, and the fonts listed in FONTS. Lettering is converted to SVG paths, so viewers do not need installed fonts.
+Hero lettering is outlined in SVG. The name stays still; a 15-second loop types three interest areas. A neutral light/dark palette follows the viewer's system preference, with a small blue cursor. CSS prefers-reduced-motion renders one complete static role and hides the cursor.
 
-Both SVGs include light/dark palettes and CSS prefers-reduced-motion fallbacks. They run as images: no JavaScript, external font requests, API keys, or scheduled workflows. This is looping presentation, not live project-status data.
+No JavaScript, hosted animation service, credentials, live-stat claims, or scheduled jobs are needed. The links remain normal HTML links rather than being baked into the artwork.
 
-The original photo and earlier Money Tracker preview remain unchanged. README labels the old UI preview explicitly.
-
-preview.html is an approximation for local inspection. GitHub determines the actual text and table styling. Older artwork/source remains in the repository for history and is not referenced by the new README.
-
-References for implementation:
-- https://github.com/DenverCoder1/readme-typing-svg
-- https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+preview.html approximates the README. GitHub controls final text styling and image sizing. Older artwork and scripts remain unreferenced for history; the active generator is scripts/build_hero.py.

@@ -87,3 +87,16 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Browser validation completed on the candidate commit's GitHub-rendered README: SVGs loaded, the camera scene changed to the edit-timeline scene between observations, the selected-work accent changed position, and project tables and images rendered. Desktop light appearance was inspected; dark and mobile appearances were not visually tested. Reduced-motion fallback was checked in source, not through an OS setting.
 
 - Final published profile was inspected in the browser. Refined the typing caret to follow the revealed text instead of remaining at the end of the line.
+
+
+## 2026-12-24 — Hero-only profile
+
+- User rejected the warm palette and staged workbench as looking AI-made, then explicitly requested removing project sections because GitHub already provides pinned repositories.
+- Replace the README with only an animated hero and one native row of portfolio, creative-work, and email links. Do not change pinned repository settings.
+- Use GitHub-like neutral white/charcoal backgrounds and black/white lettering. The small cursor uses GitHub blue; remove terracotta, sage, decorative handwriting, slogans, staged scenes, project tables, and old screenshots from the visible README.
+- Keep the name stationary and type three short interest areas on a 15-second loop. Do not imply live activity or project status.
+- Include a separate 440px artwork variant for viewports below 600px so mobile text does not rely on shrinking the desktop banner.
+- Render full static text and hide the cursor under prefers-reduced-motion. Outline font glyphs so the image does not request remote fonts.
+- Keep links outside the image for normal keyboard navigation and mobile use.
+- Preserve existing unused repository files; the active generator is scripts/build_hero.py.
+- Validation: both SVGs parsed as XML; verified local image targets and that README has no project tables or descriptions. Live browser checks are recorded after rendering.

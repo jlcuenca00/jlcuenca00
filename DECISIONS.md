@@ -100,3 +100,5 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Keep links outside the image for normal keyboard navigation and mobile use.
 - Preserve existing unused repository files; the active generator is scripts/build_hero.py.
 - Validation: both SVGs parsed as XML; verified local image targets and that README has no project tables or descriptions. Live browser checks are recorded after rendering.
+
+- Browser validation: GitHub-rendered desktop light README showed the complete hero and three links, with no project sections. Observed changing typed text and the completed game-development label with its caret. Dark/reduced-motion behavior and mobile artwork were checked in source but not visually exercised.

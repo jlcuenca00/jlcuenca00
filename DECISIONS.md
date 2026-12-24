@@ -151,3 +151,25 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 
 - User requested the italic credit “generated with Platane/snk” directly under the uploaded SVG, linking to https://github.com/Platane/snk.
 - Add an em element and native hyperlink immediately after the snake image within its centered paragraph. Keep all eight labeled technology badges below the attribution.
+
+
+## 2026-12-24 — Styled labels and official introduction links
+
+- User requested styled technology names and clickable icons, asking whether documentation or introductions make the best destination.
+- Choose official overview/introduction pages, which give unfamiliar profile visitors context and access to deeper documentation, rather than API references or download-only pages.
+- Style only the technology badge labels in Space Grotesk Bold at 12.5px, matching the hero's type family. Convert glyphs to vector paths so the badges render consistently without external fonts. Keep icons, neutral backgrounds, and light/dark variants.
+- Wrap each entire badge in a native HTML anchor, so both the icon and its label are clickable and keyboard accessible. Retain the eight alt labels and descriptive link titles.
+- Verified official targets using current primary sources; PHP's /whatisphp is available, Flutter's /get-started redirects to installation so use its explanatory homepage instead, and Laravel's PHP framework overview is /php. Other targets are PostgreSQL About, Dart Overview, Microsoft Learn's C# tour and .NET introduction, and Godot's official introduction.
+- Preserve the uploaded snake, italic Platane/snk credit, hero, native links, and responsive wrapping. No change to pinned repositories.
+- Validation: parsed all 16 updated SVGs, checked outlined labels and matching light/dark widths, and confirmed eight native badge links in README.
+
+| Technology | Official destination |
+| --- | --- |
+| PHP | https://www.php.net/whatisphp |
+| Laravel | https://laravel.com/php |
+| PostgreSQL | https://www.postgresql.org/about/ |
+| Flutter | https://flutter.dev/ |
+| Dart | https://dart.dev/overview |
+| C# | https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/overview |
+| .NET | https://learn.microsoft.com/en-us/dotnet/core/introduction |
+| Godot | https://docs.godotengine.org/en/stable/about/introduction.html |

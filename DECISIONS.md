@@ -183,3 +183,14 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Generate the five text assets with scripts/build_text_links.py. Light/dark colors remain the GitHub-like blue and muted gray; no remote font service is required.
 - User also requested stack links open separately from GitHub. GitHub README rendering does not support forcing target=_blank; do not add a misleading attribute or JavaScript workaround. Explain Ctrl/middle-click behavior. Source: https://github.com/orgs/community/discussions/38634 .
 - Validation: parsed all five new SVGs and checked outlined glyphs. Confirmed the native URLs and eight existing badge anchors remain unchanged. This change does not claim to force new windows.
+
+
+## 2026-12-24 — Default attribution font and centered footer dots
+
+- User requested restoring the default font for the snake attribution and fixing low-looking footer separators.
+- Restore native italic README text for “generated with Platane/snk” and preserve its creator link.
+- Root cause of footer misalignment: native middle-dot text aligned with the surrounding text baseline, while link lettering was drawn inside 24px-tall images.
+- Replace both native separator characters with the same 24px-tall SVG canvas as the link labels. Position a small neutral circle at y=12, matching the link labels' visual center. Keep transparent backgrounds and light/dark colors.
+- Wrap decorative separator images in picture elements and use empty alt text, avoiding the automatic image-link treatment and redundant screen-reader wording.
+- Preserve all three footer link labels, their URLs, the eight stack links, and the hero/snake layout.
+- Validation: checked that both separators were replaced, native credit text is restored, and all existing href values remain identical.

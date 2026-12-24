@@ -83,3 +83,5 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Reviewed current project README files. Rename the featured project to Money Tracker, matching its current repository README, and mention its implemented daily budgets. Keep COTW fork attribution and label the retained screenshot as an earlier preview.
 - Keep the unaltered real photograph in the creative section. Leave unrelated existing repository files intact.
 - Validation: SVG XML parsing, balanced Markdown HTML, local asset references against the existing tree, and a GitHub readback after publishing. Browser observations, if completed, are recorded separately below.
+
+- Browser validation completed on the candidate commit's GitHub-rendered README: SVGs loaded, the camera scene changed to the edit-timeline scene between observations, the selected-work accent changed position, and project tables and images rendered. Desktop light appearance was inspected; dark and mobile appearances were not visually tested. Reduced-motion fallback was checked in source, not through an OS setting.

@@ -8,10 +8,14 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg" />
-    <img src="assets/tech-stack-light.svg" width="360" alt="PHP, Laravel, PostgreSQL, Flutter, Dart, C#, .NET, and Godot" title="PHP · Laravel · PostgreSQL · Flutter · Dart · C# · .NET · Godot" />
-  </picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/php-dark.svg" /><img src="assets/stack/php-light.svg" width="70" height="32" alt="PHP" title="PHP" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/laravel-dark.svg" /><img src="assets/stack/laravel-light.svg" width="93" height="32" alt="Laravel" title="Laravel" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql-dark.svg" /><img src="assets/stack/postgresql-light.svg" width="114" height="32" alt="PostgreSQL" title="PostgreSQL" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/flutter-dark.svg" /><img src="assets/stack/flutter-light.svg" width="93" height="32" alt="Flutter" title="Flutter" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/dart-dark.svg" /><img src="assets/stack/dart-light.svg" width="72" height="32" alt="Dart" title="Dart" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/csharp-dark.svg" /><img src="assets/stack/csharp-light.svg" width="70" height="32" alt="C#" title="C#" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/dotnet-dark.svg" /><img src="assets/stack/dotnet-light.svg" width="72" height="32" alt=".NET" title=".NET" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/godot-dark.svg" /><img src="assets/stack/godot-light.svg" width="79" height="32" alt="Godot" title="Godot" /></picture>
 </p>
 
 <p align="center">

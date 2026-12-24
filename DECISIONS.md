@@ -133,3 +133,15 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Local srcset paths contain no query-string commas and no runtime dependency on skillicons.dev.
 - New README order: hero, uploaded snake, technology icons, native links. Keep uploaded snake unchanged and preserve pinned repositories.
 - Validate each SVG as XML, count eight direct child SVGs in both strips, check unique IDs, and inspect GitHub's rendered image sources after publication.
+
+
+## 2026-12-24 — Visible names beside technology icons
+
+- User requested visible names beside icons and research into comparable README setups.
+- Read the current README sources of DenverCoder1, Ileriayo, alexandresanlim, and rishavchanda. DenverCoder1's tools section and Ileriayo's profile use named logo badges; alexandresanlim uses labeled stack badges alongside work. Adopt the icon-plus-name pattern, not their full page layouts.
+- References: https://github.com/DenverCoder1/DenverCoder1 ; https://github.com/Ileriayo/Ileriayo ; https://github.com/alexandresanlim/alexandresanlim ; https://github.com/Ileriayo/markdown-badges .
+- Replace the unlabeled strip with eight independent neutral badges. Each badge has its original colored technology icon on the left and a visible text name on the right: PHP, Laravel, PostgreSQL, Flutter, Dart, C#, .NET, Godot.
+- Keep total badge widths to 663px plus inter-item whitespace so they fit a typical desktop profile content column. Allow natural wrapping on narrower screens rather than shrinking all labels into unreadable text.
+- Store light/dark badge SVGs locally; use comma-free source paths and individual alt/title text. Preserve the previous dark-mode URL fix and the upstream Skill Icons MIT attribution.
+- Preserve order: hero, snake, labeled stack, links. Keep projects in pinned repositories.
+- Validation: parsed all 16 SVGs, checked eight visible text labels per theme, and verified the README contains eight badges without changing banner/snake/link sections.

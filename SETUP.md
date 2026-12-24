@@ -1,6 +1,6 @@
 # Profile maintenance
 
-The README intentionally contains only an animated hero and a native link row. Projects belong in GitHub's pinned repository section.
+The README contains an animated hero, the uploaded snake, a compact labeled technology row, and native links. Projects belong in GitHub's pinned repository section.
 
 - assets/hero.svg: desktop version, 960 × 292.
 - assets/hero-mobile.svg: compact version, 440 × 240, selected below 600px.
@@ -11,3 +11,7 @@ Hero lettering is outlined in SVG. The name stays still; a 15-second loop types 
 No JavaScript, hosted animation service, credentials, live-stat claims, or scheduled jobs are needed. The links remain normal HTML links rather than being baked into the artwork.
 
 preview.html approximates the README. GitHub controls final text styling and image sizing. Older artwork and scripts remain unreferenced for history; the active generator is scripts/build_hero.py.
+
+## Labeled technology row
+
+assets/stack contains eight icon-plus-name SVG badges in light and dark variants. Each shows the logo on the left and the technology name on the right. Keep each badge as a separate inline picture so the row wraps naturally on narrow screens. All images are hosted in the repository; no live icon API is required. Skill Icons attribution is in THIRD_PARTY_LICENSES.md.

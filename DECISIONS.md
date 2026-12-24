@@ -122,3 +122,14 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Use descriptive alt text without asserting the uploaded grid is verified current account data.
 - The upload is a fixed contribution snapshot with a looping animation. No automatic data refresh, workflow, or credential changes are part of this request.
 - Preserve the existing README content and record the addition in this decision log. Validate the published README and uploaded blob through readback.
+
+
+## 2026-12-24 — Fix dark-mode icons and reorder snake
+
+- User reported that only PHP was visible and requested the snake before the links.
+- Confirmed the root cause in GitHub's rendered DOM: the dark-mode source srcset had been rewritten to a Camo URL encoding only https://skillicons.dev/icons?i=php. The normal light img src still contained all eight icon IDs. The previous light-only visual check missed the dark-source failure.
+- Replace the remote multi-icon API URLs with two repository-hosted strips, each explicitly containing all eight icons in order: PHP, Laravel, PostgreSQL, Flutter, Dart, C#, .NET, Godot.
+- Obtain original icon SVGs from tandpfun/skill-icons. Preserve the original icon geometry, prefix internal IDs to avoid collisions, and assemble eight 48px nested SVGs with 8px gaps. Retain upstream MIT attribution in THIRD_PARTY_LICENSES.md.
+- Local srcset paths contain no query-string commas and no runtime dependency on skillicons.dev.
+- New README order: hero, uploaded snake, technology icons, native links. Keep uploaded snake unchanged and preserve pinned repositories.
+- Validate each SVG as XML, count eight direct child SVGs in both strips, check unique IDs, and inspect GitHub's rendered image sources after publication.

@@ -4,9 +4,13 @@
 </picture>
 
 <p align="center">
+  <img src="assets/github-user-contribution.svg" width="100%" alt="Animated snake moving through a contribution-style grid." />
+</p>
+
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,postgres,flutter,dart,cs,dotnet,godot&amp;theme=dark&amp;perline=8" />
-    <img src="https://skillicons.dev/icons?i=php,laravel,postgres,flutter,dart,cs,dotnet,godot&amp;theme=light&amp;perline=8" width="360" alt="PHP, Laravel, PostgreSQL, Flutter, Dart, C#, .NET, and Godot" title="PHP · Laravel · PostgreSQL · Flutter · Dart · C# · .NET · Godot" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg" />
+    <img src="assets/tech-stack-light.svg" width="360" alt="PHP, Laravel, PostgreSQL, Flutter, Dart, C#, .NET, and Godot" title="PHP · Laravel · PostgreSQL · Flutter · Dart · C# · .NET · Godot" />
   </picture>
 </p>
 
@@ -16,8 +20,4 @@
   <a href="https://jlcuenca00.github.io/photography/">Photos &amp; films</a>
   &nbsp; · &nbsp;
   <a href="mailto:cuencajakekevin@gmail.com">Email</a>
-</p>
-
-<p align="center">
-  <img src="assets/github-user-contribution.svg" width="100%" alt="Animated snake moving through a contribution-style grid." />
 </p>

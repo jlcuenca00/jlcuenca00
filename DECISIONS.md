@@ -85,3 +85,5 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Validation: SVG XML parsing, balanced Markdown HTML, local asset references against the existing tree, and a GitHub readback after publishing. Browser observations, if completed, are recorded separately below.
 
 - Browser validation completed on the candidate commit's GitHub-rendered README: SVGs loaded, the camera scene changed to the edit-timeline scene between observations, the selected-work accent changed position, and project tables and images rendered. Desktop light appearance was inspected; dark and mobile appearances were not visually tested. Reduced-motion fallback was checked in source, not through an OS setting.
+
+- Final published profile was inspected in the browser. Refined the typing caret to follow the revealed text instead of remaining at the end of the line.

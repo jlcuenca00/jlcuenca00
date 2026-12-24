@@ -39,7 +39,7 @@ ANIM='''
 @keyframes film{0%,63%{opacity:0}67%,95%{opacity:1}98%,100%{opacity:0}}
 .typing{clip-path:inset(0 0 0 0);animation:type 15s steps(23,end) infinite}
 @keyframes type{0%{clip-path:inset(0 100% 0 0)}14%,95%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
-.cursor{animation:cursor 1.2s steps(1,end) infinite}@keyframes cursor{0%,55%{opacity:1}56%,100%{opacity:0}}
+.cursor{animation:cursor 1.2s steps(1,end) infinite,caret 15s steps(23,end) infinite}@keyframes caret{0%{transform:translateX(0)}14%,95%{transform:translateX(343px)}100%{transform:translateX(0)}}@keyframes cursor{0%,55%{opacity:1}56%,100%{opacity:0}}
 .focus{transform-origin:778px 175px;animation:focus 15s ease-in-out infinite}@keyframes focus{0%,33%,64%,100%{transform:scale(1)}44%{transform:scale(.86)}53%{transform:scale(1)}}
 .playhead{animation:play 15s linear infinite}@keyframes play{0%,65%{transform:translateX(0)}95%,100%{transform:translateX(165px)}}
 .reduced{display:none}
@@ -52,7 +52,7 @@ b+=lettering('DUMAGUETE, PH',780,32,12,'mono','muted')
 b+=lettering('hey, i\'m',32,103,27,'hand','accent')
 b+=lettering('Jake Cuenca.',29,183,69,'name')
 b+='<g class="typing">'+lettering('building things i want to use.',34,228,19,'mono','accent')+'</g>'
-b+='<rect x="390" y="211" width="2" height="21" class="accent cursor"/>'
+b+='<rect x="34" y="211" width="2" height="21" class="accent cursor"/>'
 b+=lettering('software, photographs & the occasional film.',34,274,18,'sans','muted')
 b+='<path d="M34 306H570" class="line"/>'
 b+=lettering('Asian College',34,329,12,'mono','muted')

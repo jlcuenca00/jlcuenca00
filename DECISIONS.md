@@ -204,3 +204,15 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Keep the existing stepped type/delete motion and matched caret position, while lengthening the fade between roles and changing the caret blink to a gentle 1.2-second opacity fade.
 - Apply identical pacing to desktop and mobile SVGs and their generator. Preserve wording, geometry, themes, reduced-motion behavior, snake, links, and badges.
 - Validation: compared SVG contents outside their style blocks byte-for-byte; only animation CSS changed. Checked both role delays (7s and 14s), 21s loop durations, and updated generator timing. Verified GitHub file readback after publishing; no live-browser playback check was performed.
+
+
+## 2026-12-25 — Automatic contribution snake refresh
+
+- User authorized a daily GitHub Actions refresh and an initial run.
+- Add .github/workflows/contribution-snake.yml with a daily UTC schedule of 15:37 (23:37 Asia/Manila), workflow_dispatch for manual refresh, and a path-filtered push trigger to run immediately when the workflow is installed or edited.
+- Use Platane/snk's SVG-only v3 action, pinned to inspected commit d8f6715049803e982ee5ff501b6b9b7d5deeb09b, and checkout v4 pinned to 11d5960a326750d5838078e36cf38b85af677262.
+- Read the repository owner's current contribution graph using the built-in action token. No personal access token or additional secret is required.
+- Regenerate the exact existing README image path and preserve the purple snake / dark green palette from the upload. Keep the credit and page layout unchanged.
+- Commit only the generated SVG as github-actions[bot] and skip the commit when unchanged. Generated commits do not impersonate the user or manufacture personal contribution activity.
+- Give contents:write only to the refresh job for publishing this repository's image. Serialize runs, time out after ten minutes, rebase onto current main before publishing, and never force-push.
+- Scheduled runs can be delayed by GitHub; no exact-time guarantee. Initial execution is triggered by installing the workflow, avoiding a separate dispatch capability requirement.

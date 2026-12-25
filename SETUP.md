@@ -15,3 +15,10 @@ preview.html approximates the README. GitHub controls final text styling and ima
 ## Labeled technology row
 
 assets/stack contains eight icon-plus-name SVG badges in light and dark variants. Each shows the logo on the left and the technology name on the right. Keep each badge as a separate inline picture so the row wraps naturally on narrow screens. All images are hosted in the repository; no live icon API is required. Skill Icons attribution is in THIRD_PARTY_LICENSES.md.
+
+
+## Automatic contribution snake
+
+[Refresh contribution snake](https://github.com/jlcuenca00/jlcuenca00/actions/workflows/contribution-snake.yml) runs daily around 23:37 Philippines time (15:37 UTC), and whenever the workflow file changes. Use Run workflow on that page for an extra refresh.
+
+It fetches the owner's current contribution graph and updates assets/github-user-contribution.svg. Purple snake and existing green palette are preserved. It uses the built-in GITHUB_TOKEN and publishes only changed SVG output under github-actions[bot]; no personal token setup is required. This does not create personal contribution credit from the bot's scheduled updates.

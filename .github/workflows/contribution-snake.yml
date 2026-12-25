@@ -1,0 +1,52 @@
+name: Refresh contribution snake
+
+on:
+  schedule:
+    # 23:37 Asia/Manila (UTC+8). GitHub may start scheduled jobs later.
+    - cron: "37 15 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/contribution-snake.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Generate current contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/github-user-contribution.svg?palette=github-dark&color_snake=purple&color_dots=#161b22,#01311f,#034525,#0f6d31,#00c647
+
+      - name: Publish updated animation
+        run: |
+          test -s assets/github-user-contribution.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --autostash origin main
+          git add -- assets/github-user-contribution.svg
+          if git diff --cached --quiet; then
+            echo "Contribution snake is already current."
+            exit 0
+          fi
+          git commit -m "Refresh contribution snake"
+          git push origin HEAD:main

@@ -35,8 +35,8 @@ def build(w,h,mobile=False):
 @media(prefers-color-scheme:dark){.paper{fill:#0d1117}.ink{fill:#f0f3f6}.muted{fill:#9ba6b2}.line{stroke:#30363d}.caret{fill:#58a6ff}}
 .role{opacity:0}.role0{opacity:1}
 @keyframes cycle{0%,30%{opacity:1}33.334%,100%{opacity:0}}
-@keyframes reveal{0%{clip-path:inset(0 100% 0 0)}12%,29%{clip-path:inset(0 0 0 0)}33.334%,100%{clip-path:inset(0 100% 0 0)}}
-@keyframes blink{0%,50%{opacity:1}51%,100%{opacity:0}}
+@keyframes reveal{0%{clip-path:inset(0 100% 0 0)}8%,28%{clip-path:inset(0 0 0 0)}33.334%,100%{clip-path:inset(0 100% 0 0)}}
+@keyframes blink{0%,40%,100%{opacity:1}60%,80%{opacity:0}}
 '''
  body=f'<rect width="{w}" height="{h}" class="paper"/>'
  body+=label('@jlcuenca00',pad,28,meta_size,cls='muted')
@@ -47,11 +47,11 @@ def build(w,h,mobile=False):
  body+=label(title,(w-width(title,name_size,'name'))/2,name_y,name_size,'name')
  roles=['web & mobile development','game development','photography & filmmaking']
  for i,s in enumerate(roles):
-  delay=i*5
+  delay=i*7
   tw=width(s,role_size);x=(w-tw)/2
-  css+=f'.role{i}{{animation:cycle 15s linear {delay}s infinite}}.type{i}{{animation:reveal 15s steps({len(s)},end) {delay}s infinite}}'
-  css+=f'@keyframes follow{i}{{0%{{transform:translateX(0)}}12%,29%{{transform:translateX({tw+5:.2f}px)}}33.334%,100%{{transform:translateX(0)}}}}'
-  css+=f'.caret{i}{{animation:follow{i} 15s steps({len(s)},end) {delay}s infinite,blink 1s steps(1,end) infinite}}'
+  css+=f'.role{i}{{animation:cycle 21s linear {delay}s infinite}}.type{i}{{animation:reveal 21s steps({len(s)},end) {delay}s infinite}}'
+  css+=f'@keyframes follow{i}{{0%{{transform:translateX(0)}}8%,28%{{transform:translateX({tw+5:.2f}px)}}33.334%,100%{{transform:translateX(0)}}}}'
+  css+=f'.caret{i}{{animation:follow{i} 21s steps({len(s)},end) {delay}s infinite,blink 1.2s ease-in-out infinite}}'
   body+=f'<g class="role role{i}"><g class="type{i}">'+label(s,x,role_y,role_size,cls='muted')+'</g>'
   body+=f'<rect x="{x:.2f}" y="{role_y-role_size+3}" width="2" height="{role_size}" class="caret caret{i}"/></g>'
  footer='BS Information Technology / Asian College'

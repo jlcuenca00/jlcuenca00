@@ -194,3 +194,13 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Wrap decorative separator images in picture elements and use empty alt text, avoiding the automatic image-link treatment and redundant screen-reader wording.
 - Preserve all three footer link labels, their URLs, the eight stack links, and the hero/snake layout.
 - Validation: checked that both separators were replaced, native credit text is restored, and all existing href values remain identical.
+
+
+## 2026-12-25 — Hero animation pacing
+
+- User approved polishing the hero's typing animation, specifically smoother transitions and longer reading pauses. The earlier proposed static snake change was rejected and was not made.
+- Extend the complete three-phrase loop from 15 to 21 seconds, with phrases starting 7 seconds apart rather than 5.
+- Finish typing at 8% of the new loop (1.68 seconds), then hold the full phrase until 28% (5.88 seconds): a 4.2-second full-text pause instead of 2.55 seconds.
+- Keep the existing stepped type/delete motion and matched caret position, while lengthening the fade between roles and changing the caret blink to a gentle 1.2-second opacity fade.
+- Apply identical pacing to desktop and mobile SVGs and their generator. Preserve wording, geometry, themes, reduced-motion behavior, snake, links, and badges.
+- Validation: compared SVG contents outside their style blocks byte-for-byte; only animation CSS changed. Checked both role delays (7s and 14s), 21s loop durations, and updated generator timing. Verified GitHub file readback after publishing; no live-browser playback check was performed.

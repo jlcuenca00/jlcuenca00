@@ -4,6 +4,10 @@
 </picture>
 
 <p align="center">
+  <sub>Currently building: <a href="https://github.com/jlcuenca00/budget-tracker">Money Tracker</a> and a <a href="https://github.com/jlcuenca00/typing-roguelite">typing roguelite</a>.</sub>
+</p>
+
+<p align="center">
   <img src="assets/github-user-contribution.svg" width="100%" alt="Animated snake moving through a contribution-style grid." />
   <br />
   <em>generated with <a href="https://github.com/Platane/snk">Platane/snk</a></em>

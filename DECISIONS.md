@@ -218,3 +218,12 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Scheduled runs can be delayed by GitHub; no exact-time guarantee. Initial execution is triggered by installing the workflow, avoiding a separate dispatch capability requirement.
 
 - Initial validation succeeded: Actions run https://github.com/jlcuenca00/jlcuenca00/actions/runs/51809291715 completed successfully, including generation and publishing. Verified the updated SVG on main and the github-actions[bot] refresh commit.
+
+
+## 2026-12-26 — Currently building line
+
+- User approved adding a single currently-building sentence while retaining the hero-focused layout.
+- Add a compact centered line immediately beneath the hero: “Currently building: Money Tracker and a typing roguelite.” Link each name directly to its repository.
+- Checked both project README files: Money Tracker is an Android beta and Typing Roguelite is a Godot prototype. Do not imply either is a finished release.
+- Keep the snake, attribution, eight technology links, footer typography, and pinned repositories unchanged.
+- Validate the added sentence and both link destinations through GitHub readback.

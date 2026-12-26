@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="82" viewBox="0 54 880 82" role="img"><title>Money Tracker — Android beta</title><desc>Currently building: Money Tracker, an offline Android expense tracker in beta; and Typing Roguelite, a typing-powered combat prototype.</desc><style>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="82" viewBox="0 54 880 82" role="img"><rect x="0" y="54" width="880" height="82" rx="5" fill="#2f9e88" fill-opacity="0.055" /><rect x="0" y="70" width="2" height="50" rx="1" fill="#2f9e88" fill-opacity="0.28" /><title>Money Tracker — Android beta</title><desc>Currently building: Money Tracker, an offline Android expense tracker in beta; and Typing Roguelite, a typing-powered combat prototype.</desc><style>
 .panel{fill:#f6f8fa;stroke:#d1d9e0}.ink{fill:#1f2328}.muted{fill:#59636e}.name{fill:#0969da}.prompt{fill:#1a7f37}.rule{stroke:#d1d9e0}.cursor{animation:blink 1.2s steps(1,end) infinite}
 @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
 @media(prefers-color-scheme:dark){.panel{fill:#161b22;stroke:#30363d}.ink{fill:#e6edf3}.muted{fill:#9ba6b2}.name{fill:#79c0ff}.prompt{fill:#3fb950}.rule{stroke:#30363d}}

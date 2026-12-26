@@ -281,3 +281,13 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Place the three rows inside one native table to retain a compact terminal boundary. Remove the standalone Money Tracker / Typing Roguelite links below the terminal. Preserve the monospace text, statuses, cursor animation, reduced-motion rule and responsive crops.
 - Update scripts/build_terminal.py to regenerate all six segment assets. Keep the 21 badges, main links, hero and snake unchanged.
 - Validation: parsed all six SVGs; checked row crop boundaries, individual repository anchors and the absence of the previous outside link paragraph. Verify published README by exact readback.
+
+
+## 2026-12-26 — Restrained project background accents
+
+- User requested subtle background styling for each terminal project entry.
+- Add a 5.5%-opacity teal wash to Money Tracker and muted violet wash to Typing Roguelite. A narrow 2px edge marker at 28% opacity gives each row a quiet identity.
+- Use translucent fills so the existing GitHub light/dark table background still dominates. Avoid patterns, shadows, extra labels, or new motion.
+- Apply identical accents to desktop and mobile row assets. Preserve all existing text, crop dimensions, clickable row anchors, cursor behavior, header, README and 21 stack badges.
+- Update scripts/build_terminal.py for reproducible regeneration.
+- Validation: parsed all four modified project SVGs; checked the two added background rectangles, unchanged viewBox dimensions, and matching treatment in both sizes. Verify assets and unchanged README through published readback. No live browser check claimed.

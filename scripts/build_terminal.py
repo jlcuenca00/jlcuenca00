@@ -41,7 +41,7 @@ def terminal_segment(kind,mobile=False):
     ET.register_namespace("", "http://www.w3.org/2000/svg")
     root=ET.fromstring(terminal(mobile))
     # Native README anchors wrap separate images, making each visible project
-    # row clickable. Transparent crops sit inside one native terminal table.
+    # row clickable. Subtly tinted crops sit inside one native terminal table.
     for rect in list(root.findall("{http://www.w3.org/2000/svg}rect")):
         if rect.get("class")=="panel":
             root.remove(rect)
@@ -52,6 +52,19 @@ def terminal_segment(kind,mobile=False):
         cuts={"header":(0,54),"money":(54,82),"typing":(136,102)}
         width=880
     top,height=cuts[kind]
+    # Keep the treatment quiet: a low-opacity wash and a short edge marker.
+    # Explicit crop coordinates preserve the existing text and clickable rows.
+    if kind != "header":
+        ns="{http://www.w3.org/2000/svg}"
+        accent="#2f9e88" if kind=="money" else "#7b78c9"
+        background=ET.Element(ns+"rect",{
+            "x":"0","y":str(top),"width":str(width),"height":str(height),
+            "rx":"5","fill":accent,"fill-opacity":"0.055"})
+        edge=ET.Element(ns+"rect",{
+            "x":"0","y":str(top+16),"width":"2","height":str(height-32),
+            "rx":"1","fill":accent,"fill-opacity":"0.28"})
+        root.insert(0,background)
+        root.insert(1,edge)
     root.set("height",str(height))
     root.set("viewBox",f"0 {top} {width} {height}")
     root.find("{http://www.w3.org/2000/svg}title").text={

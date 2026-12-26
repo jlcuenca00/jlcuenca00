@@ -27,3 +27,10 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 The same Skill Icons MIT attribution also applies to the icon artwork in assets/stack/*.svg. Neutral badge backgrounds and visible text labels were added; original icon geometry is unchanged.
+
+
+## Simple Icons — profile stack badges
+
+The logos in assets/stack-badges (except C#) are sourced from https://github.com/simple-icons/simple-icons and distributed under CC0 1.0 Universal: https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md . Brand names and marks belong to their respective owners.
+
+The C# logo is derived from the existing Skill Icons artwork covered by the MIT notice above; its square background was removed. Badge layout and outlined label lettering are original. The rectangular icon-plus-name formatting was inspired by https://github.com/whatastickleydude/whatastickleydude ; no biography or custom artwork was copied.

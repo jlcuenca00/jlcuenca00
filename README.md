@@ -10,14 +10,30 @@
 </p>
 
 <p align="center">
-  <a href="https://www.php.net/whatisphp" title="PHP — official introduction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/php-dark.svg" /><img src="assets/stack/php-light.svg" width="71" height="32" alt="PHP" /></picture></a>
-  <a href="https://laravel.com/php" title="Laravel — official introduction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/laravel-dark.svg" /><img src="assets/stack/laravel-light.svg" width="91" height="32" alt="Laravel" /></picture></a>
-  <a href="https://www.postgresql.org/about/" title="PostgreSQL — official introduction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql-dark.svg" /><img src="assets/stack/postgresql-light.svg" width="119" height="32" alt="PostgreSQL" /></picture></a>
-  <a href="https://flutter.dev/" title="Flutter — official introduction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/flutter-dark.svg" /><img src="assets/stack/flutter-light.svg" width="89" height="32" alt="Flutter" /></picture></a>
-  <a href="https://dart.dev/overview" title="Dart — official introduction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/dart-dark.svg" /><img src="assets/stack/dart-light.svg" width="74" height="32" alt="Dart" /></picture></a>
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/overview" title="C# — official introduction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/csharp-dark.svg" /><img src="assets/stack/csharp-light.svg" width="68" height="32" alt="C#" /></picture></a>
-  <a href="https://learn.microsoft.com/en-us/dotnet/core/introduction" title=".NET — official introduction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/dotnet-dark.svg" /><img src="assets/stack/dotnet-light.svg" width="75" height="32" alt=".NET" /></picture></a>
-  <a href="https://docs.godotengine.org/en/stable/about/introduction.html" title="Godot — official introduction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/godot-dark.svg" /><img src="assets/stack/godot-light.svg" width="85" height="32" alt="Godot" /></picture></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5 — official documentation"><img src="assets/stack-badges/html.svg" height="28" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS — official documentation"><img src="assets/stack-badges/css.svg" height="28" alt="CSS" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript — official documentation"><img src="assets/stack-badges/javascript.svg" height="28" alt="JavaScript" /></a>
+  <a href="https://www.php.net/whatisphp" title="PHP — official documentation"><img src="assets/stack-badges/php.svg" height="28" alt="PHP" /></a>
+  <a href="https://www.python.org/about/" title="Python — official documentation"><img src="assets/stack-badges/python.svg" height="28" alt="Python" /></a>
+  <a href="https://dart.dev/overview" title="Dart — official documentation"><img src="assets/stack-badges/dart.svg" height="28" alt="Dart" /></a>
+  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/overview" title="C# — official documentation"><img src="assets/stack-badges/csharp.svg" height="28" alt="C#" /></a>
+  <a href="https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html" title="GDScript — official documentation"><img src="assets/stack-badges/gdscript.svg" height="28" alt="GDScript" /></a>
+
+  <a href="https://laravel.com/php" title="Laravel — official documentation"><img src="assets/stack-badges/laravel.svg" height="28" alt="Laravel" /></a>
+  <a href="https://react.dev/learn" title="React — official documentation"><img src="assets/stack-badges/react.svg" height="28" alt="React" /></a>
+  <a href="https://tailwindcss.com/docs" title="Tailwind CSS — official documentation"><img src="assets/stack-badges/tailwind.svg" height="28" alt="Tailwind CSS" /></a>
+  <a href="https://alpinejs.dev/start-here" title="Alpine.js — official documentation"><img src="assets/stack-badges/alpine.svg" height="28" alt="Alpine.js" /></a>
+  <a href="https://flask.palletsprojects.com/en/stable/" title="Flask — official documentation"><img src="assets/stack-badges/flask.svg" height="28" alt="Flask" /></a>
+  <a href="https://vite.dev/guide/" title="Vite — official documentation"><img src="assets/stack-badges/vite.svg" height="28" alt="Vite" /></a>
+
+  <a href="https://flutter.dev/" title="Flutter — official documentation"><img src="assets/stack-badges/flutter.svg" height="28" alt="Flutter" /></a>
+  <a href="https://learn.microsoft.com/en-us/dotnet/core/introduction" title=".NET — official documentation"><img src="assets/stack-badges/dotnet.svg" height="28" alt=".NET" /></a>
+  <a href="https://docs.godotengine.org/en/stable/about/introduction.html" title="Godot — official documentation"><img src="assets/stack-badges/godot.svg" height="28" alt="Godot" /></a>
+  <a href="https://www.postgresql.org/about/" title="PostgreSQL — official documentation"><img src="assets/stack-badges/postgresql.svg" height="28" alt="PostgreSQL" /></a>
+
+  <a href="https://www.sqlite.org/about.html" title="SQLite — official documentation"><img src="assets/stack-badges/sqlite.svg" height="28" alt="SQLite" /></a>
+  <a href="https://git-scm.com/about" title="Git — official documentation"><img src="assets/stack-badges/git.svg" height="28" alt="Git" /></a>
+  <a href="https://docs.github.com/en/actions/get-started/understand-github-actions" title="GitHub Actions — official documentation"><img src="assets/stack-badges/githubactions.svg" height="28" alt="GitHub Actions" /></a>
 </p>
 
 <p align="center">
@@ -28,27 +44,41 @@
   <a href="mailto:cuencajakekevin@gmail.com" title="Email Jake"><img src="assets/text/email.svg" width="41" height="24" alt="Email" /></a>
 </p>
 
-<br>
+
+<br />
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/building/heading-mobile.svg" />
-  <img src="assets/building/heading.svg" width="100%" alt="Currently building" />
+  <source media="(max-width: 600px)" srcset="assets/building/section-title-mobile.svg" />
+  <img src="assets/building/section-title.svg" width="100%" alt="Currently building" />
 </picture>
 
-<p>
-  <a href="https://github.com/jlcuenca00/budget-tracker" title="Explore Money Tracker">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/building/money-tracker-mobile.svg" />
-      <img src="assets/building/money-tracker.svg" width="100%" alt="Money Tracker — Android beta. Offline-first expenses, multiple wallets, quick shortcuts, and daily budgets. Flutter, Dart, Drift, Riverpod." />
-    </picture>
-  </a>
-</p>
+<a href="https://github.com/jlcuenca00/budget-tracker"><img src="assets/building/money-title.svg" width="400" alt="01 — Money Tracker" /></a>
 
-<p>
-  <a href="https://github.com/jlcuenca00/typing-roguelite" title="Explore Typing Roguelite">
-    <picture>
-      <source media="(max-width: 600px)" srcset="assets/building/typing-roguelite-mobile.svg" />
-      <img src="assets/building/typing-roguelite.svg" width="100%" alt="Typing Roguelite — game prototype. Words power combat, with weapon builds and elemental reactions. Godot and GDScript." />
-    </picture>
-  </a>
-</p>
+<img align="right" src="assets/building/money-ui-study.png" width="140" alt="Earlier Money Tracker interface study: amount entry, wallet selection, and the number keypad." />
+
+Logging an expense should take a few taps. I'm building a tracker around that: quick entry, multiple wallets, and a daily allowance that stays on your device.
+
+**Android beta** · Flutter / Dart / Riverpod / Drift + SQLite
+
+[Explore the project ↗](https://github.com/jlcuenca00/budget-tracker)
+
+<sub>Interface shown: an earlier UI study.</sub>
+
+<br clear="all" />
+
+---
+
+<a href="https://github.com/jlcuenca00/typing-roguelite"><img src="assets/building/typing-title.svg" width="400" alt="02 — Typing Roguelite" /></a>
+
+Type a word. Fire a weapon. Try to keep up with the horde.
+
+A Godot prototype where typing drives combat. I'm working on the balance between satisfying destruction and a screen you can still read.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/building/shotgun-sketch-mobile.svg" />
+  <img src="assets/building/shotgun-sketch.svg" width="100%" alt="Mechanic sketch, not gameplay footage: completing a word fires five shotgun projectiles." />
+</picture>
+
+**Playable prototype** · Godot / GDScript
+
+[Explore the project ↗](https://github.com/jlcuenca00/typing-roguelite)

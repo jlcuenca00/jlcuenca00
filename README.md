@@ -45,37 +45,12 @@
 <br />
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/building/section-title-mobile.svg" />
-  <img src="assets/building/section-title.svg" width="100%" alt="Currently building" />
+  <source media="(max-width: 600px)" srcset="assets/building/terminal-mobile.svg" />
+  <img src="assets/building/terminal.svg" width="100%" alt="Currently building: Money Tracker — offline Android expense tracker, beta. Typing Roguelite — type words and fight hordes, prototype." />
 </picture>
 
-<a href="https://github.com/jlcuenca00/budget-tracker"><img src="assets/building/money-title.svg" width="400" alt="01 — Money Tracker" /></a>
-
-<img align="right" src="assets/building/money-ui-study.png" width="140" alt="Earlier Money Tracker interface study: amount entry, wallet selection, and the number keypad." />
-
-Logging an expense should take a few taps. I'm building a tracker around that: quick entry, multiple wallets, and a daily allowance that stays on your device.
-
-**Android beta** · Flutter / Dart / Riverpod / Drift + SQLite
-
-[Explore the project ↗](https://github.com/jlcuenca00/budget-tracker)
-
-<sub>Interface shown: an earlier UI study.</sub>
-
-<br clear="all" />
-
----
-
-<a href="https://github.com/jlcuenca00/typing-roguelite"><img src="assets/building/typing-title.svg" width="400" alt="02 — Typing Roguelite" /></a>
-
-Type a word. Fire a weapon. Try to keep up with the horde.
-
-A Godot prototype where typing drives combat. I'm working on the balance between satisfying destruction and a screen you can still read.
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/building/shotgun-sketch-mobile.svg" />
-  <img src="assets/building/shotgun-sketch.svg" width="100%" alt="Mechanic sketch, not gameplay footage: completing a word fires five shotgun projectiles." />
-</picture>
-
-**Playable prototype** · Godot / GDScript
-
-[Explore the project ↗](https://github.com/jlcuenca00/typing-roguelite)
+<p align="center">
+  <a href="https://github.com/jlcuenca00/budget-tracker">Money Tracker ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/jlcuenca00/typing-roguelite">Typing Roguelite ↗</a>
+</p>

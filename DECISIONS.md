@@ -262,3 +262,13 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Validation: parsed all new SVGs as XML; checked 21 badge links, source-backed names, preserved upper sections, and absence of old project-panel references. Inspected rendered React badge and mobile mechanic sketch locally. Local browser runtime was unavailable; GitHub-rendered validation is recorded separately after publishing.
 
 - GitHub-rendered candidate inspection showed all icons, linked labels, project titles, the UI screenshot and mechanic sketch. Fixed Markdown's blank-line paragraph splitting within the badge block so the complete stack wraps as one centered collection. Desktop light mode inspected; mobile and dark variants checked in source, not visually exercised.
+
+
+## 2026-12-26 — Compact terminal replacement
+
+- User approved replacing the rejected oversized project layout with a compact terminal-style Currently building section. Keep all 21 stack badges unchanged.
+- Remove the UI screenshot, large numbered project headings, mechanic sketch and long descriptions from the visible README. Retain unrelated assets and generators in the repository.
+- Use one responsive, theme-aware terminal SVG: a small prompt/header, two project names with honest beta/prototype statuses, short descriptions, and one subtle blinking cursor. Respect prefers-reduced-motion by keeping the cursor static.
+- Keep native repository links directly beneath the graphic because anchors inside an SVG displayed as an image are not interactive. Supply meaningful alt text and a separate mobile composition with readable text and explicit line breaks.
+- Use system monospace text with no external font requests. Commit scripts/build_terminal.py; it regenerates both SVGs using only Python's standard library.
+- Validation: both SVGs parsed as XML; checked mobile label/status spacing and 21 unchanged stack badges. README prefix through the main links remains byte-for-byte identical. Published readback is verified after the expected-head update.

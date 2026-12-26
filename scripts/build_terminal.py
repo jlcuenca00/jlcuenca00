@@ -65,6 +65,47 @@ def terminal_segment(kind,mobile=False):
             "rx":"1","fill":accent,"fill-opacity":"0.28"})
         root.insert(0,background)
         root.insert(1,edge)
+        # Original project-specific linework, faded toward the reading area.
+        defs=ET.Element(ns+"defs")
+        fade=ET.SubElement(defs,ns+"linearGradient",{"id":"texture-fade"})
+        for offset,opacity in [("0%","0"),("42%","0"),("68%","0.28"),("100%","1")]:
+            ET.SubElement(fade,ns+"stop",{"offset":offset,"stop-color":"white","stop-opacity":opacity})
+        mask=ET.SubElement(defs,ns+"mask",{"id":"texture-mask","maskUnits":"userSpaceOnUse","x":"0","y":str(top),"width":str(width),"height":str(height)})
+        ET.SubElement(mask,ns+"rect",{"x":"0","y":str(top),"width":str(width),"height":str(height),"fill":"url(#texture-fade)"})
+        motif=ET.Element(ns+"g",{"mask":"url(#texture-mask)","stroke":accent,"stroke-width":"1","fill":"none","opacity":"0.19","aria-hidden":"true"})
+        def mark(tag,**attrs):
+            return ET.SubElement(motif,ns+tag,{k.replace("_","-"):str(v) for k,v in attrs.items()})
+        if kind=="money":
+            # Ledger ruling, a receipt with a torn edge, and stacked coins.
+            for y in range(top+10,top+height,18):
+                mark("path",d=f"M{width-360} {y}H{width}",opacity=".36")
+            for x in range(width-330,width,56):
+                mark("path",d=f"M{x} {top}V{top+height}",stroke_dasharray="2 5",opacity=".3")
+            x,y=width-92,top+8
+            receipt=mark("g",transform=f"rotate(-10 {x+28} {y+33})")
+            ET.SubElement(receipt,ns+"path",{"d":f"M{x} {y}h54v61l-6 -4 -6 4 -6 -4 -6 4 -6 -4 -6 4 -6 -4 -6 4Z","stroke-width":"1.3"})
+            for dy,length in [(12,30),(20,36),(28,23),(40,34),(49,19)]:
+                ET.SubElement(receipt,ns+"path",{"d":f"M{x+9} {y+dy}h{length}","stroke-width":"1.2"})
+            for dx,dy in [(0,0),(6,-5)]:
+                mark("ellipse",cx=width-146+dx,cy=top+height-22+dy,rx=18,ry=9)
+        else:
+            # Arena grid, small enemy pixels, targeting marks and key outlines.
+            for x in range(width-340,width,24):
+                mark("path",d=f"M{x} {top}V{top+height}",opacity=".18")
+            for y in range(top+8,top+height,24):
+                mark("path",d=f"M{width-340} {y}H{width}",opacity=".18")
+            for x,dy,size in [(width-268,22,5),(width-220,45,7),(width-173,17,4),(width-124,56,5)]:
+                cy=top+dy
+                mark("path",d=f"M{x} {cy-size}l{size} {size} -{size} {size} -{size} -{size}Z",fill=accent,stroke="none")
+                mark("rect",x=x-10,y=cy-10,width=20,height=20,stroke_dasharray="3 5",opacity=".45")
+            x,y=width-62,top+26
+            mark("path",d=f"M{x-15} {y}h9m12 0h9M{x} {y-15}v9m0 12v9",stroke_width="1.5")
+            for i in range(3):
+                x=width-106+i*27
+                mark("rect",x=x,y=top+height-34,width=20,height=20,rx=3,stroke_width="1.3")
+                mark("path",d=f"M{x+6} {top+height-20}h8",opacity=".7")
+        root.insert(2,defs)
+        root.insert(3,motif)
     root.set("height",str(height))
     root.set("viewBox",f"0 {top} {width} {height}")
     root.find("{http://www.w3.org/2000/svg}title").text={

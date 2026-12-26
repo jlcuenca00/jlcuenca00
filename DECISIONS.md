@@ -291,3 +291,14 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Apply identical accents to desktop and mobile row assets. Preserve all existing text, crop dimensions, clickable row anchors, cursor behavior, header, README and 21 stack badges.
 - Update scripts/build_terminal.py for reproducible regeneration.
 - Validation: parsed all four modified project SVGs; checked the two added background rectangles, unchanged viewBox dimensions, and matching treatment in both sizes. Verify assets and unchanged README through published readback. No live browser check claimed.
+
+
+## 2026-12-26 — Project-specific background textures
+
+- User clarified that each project needs subtle related texture and objects, beyond a colored fill.
+- Money Tracker: add fine ledger ruling, dashed columns, a lightly tilted receipt outline with a torn edge, and stacked coin outlines.
+- Typing Roguelite: add a faint arena grid, small diamond-shaped enemy pixels, a targeting mark and keyboard key outlines.
+- Draw original SVG linework rather than stock artwork or fabricated screenshots. These are decorative motifs, not financial records, actual game captures or interactive controls.
+- Fade all motifs toward the text area with a horizontal mask. Keep them static and low contrast, behind the existing text; retain the previous quiet tint and edge accent.
+- Apply the treatment to desktop and mobile crops without changing row dimensions, labels, status text, cursor, links, header, README or technology badges.
+- Validation: parsed all four SVGs, checked masks and self-contained definitions, and visually inspected rendered desktop Money Tracker and mobile roguelite proofs on white. Text remained readable. Verify changed files and unchanged README through GitHub readback.

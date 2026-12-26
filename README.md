@@ -30,31 +30,25 @@
 
 <br>
 
-## Currently building
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/building/heading-mobile.svg" />
+  <img src="assets/building/heading.svg" width="100%" alt="Currently building" />
+</picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p>
+  <a href="https://github.com/jlcuenca00/budget-tracker" title="Explore Money Tracker">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/building/money-tracker-mobile.svg" />
+      <img src="assets/building/money-tracker.svg" width="100%" alt="Money Tracker — Android beta. Offline-first expenses, multiple wallets, quick shortcuts, and daily budgets. Flutter, Dart, Drift, Riverpod." />
+    </picture>
+  </a>
+</p>
 
-### [Money Tracker ↗](https://github.com/jlcuenca00/budget-tracker)
-
-**Android app** · Beta
-
-A personal money tracker focused on getting an expense recorded quickly. Multiple wallets, quick shortcuts, and daily budgets, with records stored on the device.
-
-`Flutter` `Dart` `Drift` `Riverpod`
-
-</td>
-<td width="50%" valign="top">
-
-### [Typing Roguelite ↗](https://github.com/jlcuenca00/typing-roguelite)
-
-**Game** · Prototype
-
-A typing-driven roguelite where words power combat. Experimenting with weapon builds, elemental reactions, and how much chaos can stay readable.
-
-`Godot` `GDScript`
-
-</td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/jlcuenca00/typing-roguelite" title="Explore Typing Roguelite">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/building/typing-roguelite-mobile.svg" />
+      <img src="assets/building/typing-roguelite.svg" width="100%" alt="Typing Roguelite — game prototype. Words power combat, with weapon builds and elemental reactions. Godot and GDScript." />
+    </picture>
+  </a>
+</p>

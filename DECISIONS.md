@@ -236,3 +236,14 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Show linked project names, honest beta/prototype statuses, short descriptions, and technology tags. Use the project scope checked in the previous update; avoid release promises, percentages, or artificial live-status indicators.
 - Preserve the hero, daily-refreshing snake, attribution, stack documentation links, and footer typography. Pinned repositories remain unchanged.
 - Validate that the old line is absent, the new section follows the footer, and both repository links are retained.
+
+
+## 2026-12-26 — Style the currently-building section
+
+- User requested styling beyond the basic heading and HTML table.
+- Replace the table with two full-width, clickable SVG project panels and a custom section heading. Keep this section below the main links.
+- Match the existing hero's Space Grotesk typography and GitHub-like neutral palette. Use stronger project titles, small monospaced beta/prototype labels, quiet dividers, and restrained technology lines. Avoid gradients, neon colors, fake progress bars, or additional looping animations.
+- Supply separate mobile assets with larger relative text and deliberate line wrapping; desktop and mobile panels retain the same status and scope.
+- Outline text for predictable font rendering. Each full panel is wrapped in a native repository link and has a descriptive alt label.
+- Preserve all content above this section, including the snake automation, creator credit, stack links, and footer.
+- Commit scripts/build_project_panels.py for regeneration. Validation: parsed all six SVG files, checked asset references and both native repository destinations, and verified published README readback. No live browser visual check was performed for this revision.

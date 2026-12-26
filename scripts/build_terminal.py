@@ -35,9 +35,35 @@ def terminal(mobile=False):
     body+=f'<rect x="{pad+22}" y="{cursor_y-13}" width="9" height="16" class="ink cursor"/>'
     desc='Currently building: Money Tracker, an offline Android expense tracker in beta; and Typing Roguelite, a typing-powered combat prototype.'
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img"><title>Currently building</title><desc>{desc}</desc><style>{STYLE}</style>{body}</svg>'
+
+def terminal_segment(kind,mobile=False):
+    import xml.etree.ElementTree as ET
+    ET.register_namespace("", "http://www.w3.org/2000/svg")
+    root=ET.fromstring(terminal(mobile))
+    # Native README anchors wrap separate images, making each visible project
+    # row clickable. Transparent crops sit inside one native terminal table.
+    for rect in list(root.findall("{http://www.w3.org/2000/svg}rect")):
+        if rect.get("class")=="panel":
+            root.remove(rect)
+    if mobile:
+        cuts={"header":(0,54),"money":(54,100),"typing":(154,124)}
+        width=400
+    else:
+        cuts={"header":(0,54),"money":(54,82),"typing":(136,102)}
+        width=880
+    top,height=cuts[kind]
+    root.set("height",str(height))
+    root.set("viewBox",f"0 {top} {width} {height}")
+    root.find("{http://www.w3.org/2000/svg}title").text={
+        "header":"Currently building",
+        "money":"Money Tracker — Android beta",
+        "typing":"Typing Roguelite — prototype"
+    }[kind]
+    return ET.tostring(root,encoding="unicode")
 if __name__=="__main__":
     target=ROOT/'assets/building'
     target.mkdir(parents=True,exist_ok=True)
     for mobile in (False,True):
-        name='terminal-mobile.svg' if mobile else 'terminal.svg'
-        (target/name).write_text(terminal(mobile),encoding="utf-8")
+        suffix="-mobile" if mobile else ""
+        for kind in ("header","money","typing"):
+            (target/f"terminal-{kind}{suffix}.svg").write_text(terminal_segment(kind,mobile),encoding="utf-8")

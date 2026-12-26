@@ -272,3 +272,12 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Keep native repository links directly beneath the graphic because anchors inside an SVG displayed as an image are not interactive. Supply meaningful alt text and a separate mobile composition with readable text and explicit line breaks.
 - Use system monospace text with no external font requests. Commit scripts/build_terminal.py; it regenerates both SVGs using only Python's standard library.
 - Validation: both SVGs parsed as XML; checked mobile label/status spacing and 21 unchanged stack badges. README prefix through the main links remains byte-for-byte identical. Published readback is verified after the expected-head update.
+
+
+## 2026-12-26 — Links inside the terminal project rows
+
+- User requested that project links be on the project entries themselves, removing the separate links below the terminal.
+- Split the terminal graphic into header and two cropped project rows. Wrap each entire project row in a native HTML anchor pointing to its own repository. Both the name and description are now within the clickable area, supporting keyboard focus and activation.
+- Place the three rows inside one native table to retain a compact terminal boundary. Remove the standalone Money Tracker / Typing Roguelite links below the terminal. Preserve the monospace text, statuses, cursor animation, reduced-motion rule and responsive crops.
+- Update scripts/build_terminal.py to regenerate all six segment assets. Keep the 21 badges, main links, hero and snake unchanged.
+- Validation: parsed all six SVGs; checked row crop boundaries, individual repository anchors and the absence of the previous outside link paragraph. Verify published README by exact readback.

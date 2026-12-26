@@ -18,19 +18,16 @@
   <a href="https://dart.dev/overview" title="Dart — official documentation"><img src="assets/stack-badges/dart.svg" height="28" alt="Dart" /></a>
   <a href="https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/overview" title="C# — official documentation"><img src="assets/stack-badges/csharp.svg" height="28" alt="C#" /></a>
   <a href="https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html" title="GDScript — official documentation"><img src="assets/stack-badges/gdscript.svg" height="28" alt="GDScript" /></a>
-
   <a href="https://laravel.com/php" title="Laravel — official documentation"><img src="assets/stack-badges/laravel.svg" height="28" alt="Laravel" /></a>
   <a href="https://react.dev/learn" title="React — official documentation"><img src="assets/stack-badges/react.svg" height="28" alt="React" /></a>
   <a href="https://tailwindcss.com/docs" title="Tailwind CSS — official documentation"><img src="assets/stack-badges/tailwind.svg" height="28" alt="Tailwind CSS" /></a>
   <a href="https://alpinejs.dev/start-here" title="Alpine.js — official documentation"><img src="assets/stack-badges/alpine.svg" height="28" alt="Alpine.js" /></a>
   <a href="https://flask.palletsprojects.com/en/stable/" title="Flask — official documentation"><img src="assets/stack-badges/flask.svg" height="28" alt="Flask" /></a>
   <a href="https://vite.dev/guide/" title="Vite — official documentation"><img src="assets/stack-badges/vite.svg" height="28" alt="Vite" /></a>
-
   <a href="https://flutter.dev/" title="Flutter — official documentation"><img src="assets/stack-badges/flutter.svg" height="28" alt="Flutter" /></a>
   <a href="https://learn.microsoft.com/en-us/dotnet/core/introduction" title=".NET — official documentation"><img src="assets/stack-badges/dotnet.svg" height="28" alt=".NET" /></a>
   <a href="https://docs.godotengine.org/en/stable/about/introduction.html" title="Godot — official documentation"><img src="assets/stack-badges/godot.svg" height="28" alt="Godot" /></a>
   <a href="https://www.postgresql.org/about/" title="PostgreSQL — official documentation"><img src="assets/stack-badges/postgresql.svg" height="28" alt="PostgreSQL" /></a>
-
   <a href="https://www.sqlite.org/about.html" title="SQLite — official documentation"><img src="assets/stack-badges/sqlite.svg" height="28" alt="SQLite" /></a>
   <a href="https://git-scm.com/about" title="Git — official documentation"><img src="assets/stack-badges/git.svg" height="28" alt="Git" /></a>
   <a href="https://docs.github.com/en/actions/get-started/understand-github-actions" title="GitHub Actions — official documentation"><img src="assets/stack-badges/githubactions.svg" height="28" alt="GitHub Actions" /></a>

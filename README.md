@@ -4,10 +4,6 @@
 </picture>
 
 <p align="center">
-  <sub>Currently building: <a href="https://github.com/jlcuenca00/budget-tracker">Money Tracker</a> and a <a href="https://github.com/jlcuenca00/typing-roguelite">typing roguelite</a>.</sub>
-</p>
-
-<p align="center">
   <img src="assets/github-user-contribution.svg" width="100%" alt="Animated snake moving through a contribution-style grid." />
   <br />
   <em>generated with <a href="https://github.com/Platane/snk">Platane/snk</a></em>
@@ -31,3 +27,34 @@
   <picture><img src="assets/text/middle-dot.svg" width="24" height="24" alt="" aria-hidden="true" /></picture>
   <a href="mailto:cuencajakekevin@gmail.com" title="Email Jake"><img src="assets/text/email.svg" width="41" height="24" alt="Email" /></a>
 </p>
+
+<br>
+
+## Currently building
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Money Tracker ↗](https://github.com/jlcuenca00/budget-tracker)
+
+**Android app** · Beta
+
+A personal money tracker focused on getting an expense recorded quickly. Multiple wallets, quick shortcuts, and daily budgets, with records stored on the device.
+
+`Flutter` `Dart` `Drift` `Riverpod`
+
+</td>
+<td width="50%" valign="top">
+
+### [Typing Roguelite ↗](https://github.com/jlcuenca00/typing-roguelite)
+
+**Game** · Prototype
+
+A typing-driven roguelite where words power combat. Experimenting with weapon builds, elemental reactions, and how much chaos can stay readable.
+
+`Godot` `GDScript`
+
+</td>
+</tr>
+</table>

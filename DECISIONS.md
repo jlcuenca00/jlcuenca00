@@ -227,3 +227,12 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Checked both project README files: Money Tracker is an Android beta and Typing Roguelite is a Godot prototype. Do not imply either is a finished release.
 - Keep the snake, attribution, eight technology links, footer typography, and pinned repositories unchanged.
 - Validate the added sentence and both link destinations through GitHub readback.
+
+
+## 2026-12-26 — Dedicated currently-building section
+
+- User found the single status line too basic and requested a dedicated section below the main links. This supersedes the previous line-only placement.
+- Remove the sentence beneath the hero. Add a Currently building heading and two equal-width project panels after Portfolio / Photos & films / Email.
+- Show linked project names, honest beta/prototype statuses, short descriptions, and technology tags. Use the project scope checked in the previous update; avoid release promises, percentages, or artificial live-status indicators.
+- Preserve the hero, daily-refreshing snake, attribution, stack documentation links, and footer typography. Pinned repositories remain unchanged.
+- Validate that the old line is absent, the new section follows the footer, and both repository links are retained.

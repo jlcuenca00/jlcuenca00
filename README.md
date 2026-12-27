@@ -46,6 +46,6 @@
 
 <table width="100%">
   <tr><td><picture><source media="(max-width: 600px)" srcset="assets/building/terminal-header-mobile.svg" /><img src="assets/building/terminal-header.svg" width="100%" alt="Currently building" /></picture></td></tr>
-  <tr><td><a href="https://github.com/jlcuenca00/budget-tracker" title="Open Money Tracker"><picture><source media="(max-width: 600px)" srcset="assets/building/terminal-money-mobile.svg" /><img src="assets/building/terminal-money.svg" width="100%" alt="Money Tracker — beta. Quick expenses and multiple wallets, offline on Android." /></picture></a></td></tr>
-  <tr><td><a href="https://github.com/jlcuenca00/typing-roguelite" title="Open Typing Roguelite"><picture><source media="(max-width: 600px)" srcset="assets/building/terminal-typing-mobile.svg" /><img src="assets/building/terminal-typing.svg" width="100%" alt="Typing Roguelite — prototype. Type words and fight hordes." /></picture></a></td></tr>
+  <tr><td><a href="https://github.com/jlcuenca00/budget-tracker" title="Open budget-tracker"><picture><source media="(max-width: 600px)" srcset="assets/building/terminal-budget-tracker-mobile.svg" /><img src="assets/building/terminal-budget-tracker.svg" width="100%" alt="budget-tracker — beta. Quick expenses and multiple wallets, offline on Android." /></picture></a></td></tr>
+  <tr><td><a href="https://github.com/jlcuenca00/typing-roguelite" title="Open typing-roguelite"><picture><source media="(max-width: 600px)" srcset="assets/building/terminal-typing-roguelite-mobile.svg" /><img src="assets/building/terminal-typing-roguelite.svg" width="100%" alt="typing-roguelite — prototype. Type words and fight hordes." /></picture></a></td></tr>
 </table>

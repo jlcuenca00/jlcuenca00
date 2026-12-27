@@ -302,3 +302,13 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Fade all motifs toward the text area with a horizontal mask. Keep them static and low contrast, behind the existing text; retain the previous quiet tint and edge accent.
 - Apply the treatment to desktop and mobile crops without changing row dimensions, labels, status text, cursor, links, header, README or technology badges.
 - Validation: parsed all four SVGs, checked masks and self-contained definitions, and visually inspected rendered desktop Money Tracker and mobile roguelite proofs on white. Text remained readable. Verify changed files and unchanged README through GitHub readback.
+
+
+## 2026-12-27 — Remove decorative backgrounds and match repository names
+
+- User clarified that the rejected part was the Currently building backgrounds, not the section itself. Retain the section and both in-row repository links.
+- Remove all custom tint, colored edge markers, receipt/coin/ledger motifs and game/keyboard textures. Use transparent row images over GitHub's native table styling.
+- Rename the visible money-tracker entry to budget-tracker, matching https://github.com/jlcuenca00/budget-tracker . Keep typing-roguelite exactly matching its repository name. Align native link titles, image alternative text and SVG titles/descriptions.
+- Generate newly named terminal-budget-tracker and terminal-typing-roguelite assets for desktop and mobile so the current README no longer references the old textured project SVGs.
+- Preserve project descriptions, statuses, cursor animation/reduced-motion fallback, dimensions, stack badges, hero, snake and main links.
+- Validation: parsed all six SVGs; confirmed that decorative definitions, masks, fills and motifs are absent and the only direct rectangle is the cursor. Checked repository naming and both native project anchors. Verify publication by exact README and asset readback.

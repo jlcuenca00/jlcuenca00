@@ -344,3 +344,12 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Treat this as a manually curated milestone, not an automated activity feed. No new workflow or external image service.
 - Preserve Currently building, all existing links, the hero, snake and 21 stack badges. Do not restore the rejected timeline or decorative backgrounds.
 - Validation: verify exact README readback, milestone destination, date and unchanged prior README content. Update main with an expected-head check and no force.
+
+
+## 2026-12-29 — Streamline profile after content review
+
+- User clarified that “proceed with your recommendation” referred to the GitHub profile recommendations from the README research discussion.
+- Remove the Latest milestone section: the combat maintenance fix is better represented in its project's commit history than as a profile-level achievement.
+- Keep the hero, contribution snake and credit, 21 stack badges, portfolio/creative/email links, and compact Currently building section with native repository anchors. Do not add another replacement section.
+- Leave pinned repository settings and project repository READMEs unchanged; improving those can be a separate scoped task.
+- Validation: checked 21 stack badge references, both project rows and unchanged README prefix; verify exact published readback after an expected-head, non-force main update.

@@ -49,3 +49,12 @@
   <tr><td><a href="https://github.com/jlcuenca00/budget-tracker" title="Open budget-tracker"><picture><source media="(max-width: 600px)" srcset="assets/building/terminal-budget-tracker-mobile.svg" /><img src="assets/building/terminal-budget-tracker.svg" width="100%" alt="budget-tracker — beta. Quick expenses and multiple wallets, offline on Android." /></picture></a></td></tr>
   <tr><td><a href="https://github.com/jlcuenca00/typing-roguelite" title="Open typing-roguelite"><picture><source media="(max-width: 600px)" srcset="assets/building/terminal-typing-roguelite-mobile.svg" /><img src="assets/building/terminal-typing-roguelite.svg" width="100%" alt="typing-roguelite — prototype. Type words and fight hordes." /></picture></a></td></tr>
 </table>
+
+<br />
+
+<h4><samp>latest milestone</samp></h4>
+
+**[typing-roguelite · combat stabilization ↗](https://github.com/jlcuenca00/typing-roguelite/commit/968c9723340b76b159ffe217967de392a618879e)**  
+<sub>21 December 2026</sub>
+
+Stopped post-death attacks and added regression checks for run summaries, controls, and XP.

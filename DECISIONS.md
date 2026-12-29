@@ -333,3 +333,14 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Remove only the timeline table and its preceding spacer from the visible README. Keep Currently building, the hero, snake, 21 stack badges and main links unchanged.
 - Retain unused timeline assets and generator for history; do not introduce a replacement section without the user's choice.
 - Validation: confirmed no timeline asset references remain and the existing project rows remain. Verify exact README readback after updating main.
+
+
+## 2026-12-29 — Latest milestone
+
+- User approved adding one compact Latest milestone entry after rejecting the dev timeline.
+- Inspect recent commits in budget-tracker, typing-roguelite and DAR-LTCMS. Select typing-roguelite commit 968c9723340b76b159ffe217967de392a618879e, dated 2026-12-21, “Freeze combat on death and verify core regression paths.”
+- Read the commit diff and its decisionlog.md entry. The implementation returns before outstanding attacks after lethal contact, and expanded tests cover death/run summaries, Tab/F6 controls and XP retention.
+- Add a small monospace section label, one linked milestone title, the actual commit date and one concrete sentence. Link directly to https://github.com/jlcuenca00/typing-roguelite/commit/968c9723340b76b159ffe217967de392a618879e . Do not imply a final game release or claim tests were rerun during this README edit.
+- Treat this as a manually curated milestone, not an automated activity feed. No new workflow or external image service.
+- Preserve Currently building, all existing links, the hero, snake and 21 stack badges. Do not restore the rejected timeline or decorative backgrounds.
+- Validation: verify exact README readback, milestone destination, date and unchanged prior README content. Update main with an expected-head check and no force.

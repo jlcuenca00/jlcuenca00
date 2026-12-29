@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="100" viewBox="0 0 400 100" role="img"><title>flask-activity — Python + Flask web exercises.</title><style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+.ink{fill:#1f2328}.muted{fill:#59636e}.name{fill:#0969da}.line{stroke:#d1d9e0;stroke-width:1}.node{fill:#fff;stroke:#8c959f;stroke-width:1.5}.prompt{fill:#1a7f37}
+@media(prefers-color-scheme:dark){.ink{fill:#e6edf3}.muted{fill:#9ba6b2}.name{fill:#79c0ff}.line{stroke:#30363d}.node{fill:#0d1117;stroke:#6e7681}.prompt{fill:#3fb950}}
+</style><text x="12" y="29" font-size="12" class="muted">2025</text><path d="M68 27V100" class="line"/><circle cx="68" cy="26" r="4" class="node"/><text x="91" y="31" font-size="17" class="name" font-weight="600">flask-activity</text><text x="91" y="58" font-size="14" class="muted">Python + Flask</text><text x="91" y="78" font-size="14" class="muted">web exercises.</text></svg>

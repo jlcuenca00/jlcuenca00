@@ -312,3 +312,16 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Generate newly named terminal-budget-tracker and terminal-typing-roguelite assets for desktop and mobile so the current README no longer references the old textured project SVGs.
 - Preserve project descriptions, statuses, cursor animation/reduced-motion fallback, dimensions, stack badges, hero, snake and main links.
 - Validation: parsed all six SVGs; confirmed that decorative definitions, masks, fills and motifs are absent and the only direct rectangle is the cursor. Checked repository naming and both native project anchors. Verify publication by exact README and asset readback.
+
+
+## 2026-12-29 — Dev timeline
+
+- User selected a dev timeline as an addition focused on their development journey.
+- Add a compact vertical timeline below the existing Currently building section. Keep the current section and all content above it intact.
+- Include five public, non-fork repositories with exact repository names: flask-activity, DAR-LTCMS, wordspace, typing-roguelite and budget-tracker. Link each visible row directly to its repository, including its name and skill description.
+- Use a 2025 marker for Flask exercises and one 2026 marker for the subsequent project group. Years follow verified public repository creation metadata; do not imply graduation dates, finished releases, expertise levels, or exact dates when the user first learned a technology.
+- Repository creation timestamps checked: flask-activity 2025-04-06; DAR-LTCMS 2026-02-05; wordspace 2026-08-31; typing-roguelite 2026-09-26; budget-tracker 2026-12-06. Initial-day commit history confirms Flask, Wordspace, Typing Roguelite and Budget Tracker activity; DAR-LTCMS had no commits on its creation day in the current history, so no creation-day development milestone is asserted.
+- Descriptions are grounded in the current READMEs and flask-activity/requirements.txt: Flask web exercises; Laravel/PostgreSQL workflows for DAR; React typing feedback and local drafts; Godot combat/upgrades/balance; Flutter state/local persistence.
+- Match the existing terminal typography and neutral light/dark palette. Use thin connectors and small nodes; omit decorative backgrounds, personal hobbies, achievements not evidenced in the repositories, and extra animations.
+- Provide separate mobile compositions with readable line breaks and native HTML anchors around each entry. Commit scripts/build_timeline.py for standard-library regeneration.
+- Validation: parsed all 12 generated SVGs; visually inspected a desktop middle row and mobile final row; checked the five repository destinations and unchanged existing README prefix. Verify publication by exact readback. No live-browser inspection claimed.

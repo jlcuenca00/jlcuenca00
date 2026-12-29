@@ -49,14 +49,3 @@
   <tr><td><a href="https://github.com/jlcuenca00/budget-tracker" title="Open budget-tracker"><picture><source media="(max-width: 600px)" srcset="assets/building/terminal-budget-tracker-mobile.svg" /><img src="assets/building/terminal-budget-tracker.svg" width="100%" alt="budget-tracker — beta. Quick expenses and multiple wallets, offline on Android." /></picture></a></td></tr>
   <tr><td><a href="https://github.com/jlcuenca00/typing-roguelite" title="Open typing-roguelite"><picture><source media="(max-width: 600px)" srcset="assets/building/terminal-typing-roguelite-mobile.svg" /><img src="assets/building/terminal-typing-roguelite.svg" width="100%" alt="typing-roguelite — prototype. Type words and fight hordes." /></picture></a></td></tr>
 </table>
-
-<br />
-
-<table width="100%">
-  <tr><td><picture><source media="(max-width: 600px)" srcset="assets/timeline/header-mobile.svg" /><img src="assets/timeline/header.svg" width="100%" alt="Dev timeline" /></picture></td></tr>
-  <tr><td><a href="https://github.com/jlcuenca00/flask-activity" title="Explore flask-activity"><picture><source media="(max-width: 600px)" srcset="assets/timeline/flask-activity-mobile.svg" /><img src="assets/timeline/flask-activity.svg" width="100%" alt="2025 — flask-activity. Python and Flask web exercises." /></picture></a></td></tr>
-  <tr><td><a href="https://github.com/jlcuenca00/DAR-LTCMS" title="Explore DAR-LTCMS"><picture><source media="(max-width: 600px)" srcset="assets/timeline/DAR-LTCMS-mobile.svg" /><img src="assets/timeline/DAR-LTCMS.svg" width="100%" alt="2026 — DAR-LTCMS. Laravel and PostgreSQL workflows for DAR." /></picture></a></td></tr>
-  <tr><td><a href="https://github.com/jlcuenca00/wordspace" title="Explore wordspace"><picture><source media="(max-width: 600px)" srcset="assets/timeline/wordspace-mobile.svg" /><img src="assets/timeline/wordspace.svg" width="100%" alt="2026 — wordspace. React interfaces, typing feedback and local drafts." /></picture></a></td></tr>
-  <tr><td><a href="https://github.com/jlcuenca00/typing-roguelite" title="Explore typing-roguelite"><picture><source media="(max-width: 600px)" srcset="assets/timeline/typing-roguelite-mobile.svg" /><img src="assets/timeline/typing-roguelite.svg" width="100%" alt="2026 — typing-roguelite. Godot combat, upgrades and game balance." /></picture></a></td></tr>
-  <tr><td><a href="https://github.com/jlcuenca00/budget-tracker" title="Explore budget-tracker"><picture><source media="(max-width: 600px)" srcset="assets/timeline/budget-tracker-mobile.svg" /><img src="assets/timeline/budget-tracker.svg" width="100%" alt="2026 — budget-tracker. Flutter, state management and local data." /></picture></a></td></tr>
-</table>

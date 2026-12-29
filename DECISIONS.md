@@ -325,3 +325,11 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Match the existing terminal typography and neutral light/dark palette. Use thin connectors and small nodes; omit decorative backgrounds, personal hobbies, achievements not evidenced in the repositories, and extra animations.
 - Provide separate mobile compositions with readable line breaks and native HTML anchors around each entry. Commit scripts/build_timeline.py for standard-library regeneration.
 - Validation: parsed all 12 generated SVGs; visually inspected a desktop middle row and mobile final row; checked the five repository destinations and unchanged existing README prefix. Verify publication by exact readback. No live-browser inspection claimed.
+
+
+## 2026-12-29 — Remove dev timeline
+
+- User rejected the timeline and requested its removal, while asking for another addition to consider.
+- Remove only the timeline table and its preceding spacer from the visible README. Keep Currently building, the hero, snake, 21 stack badges and main links unchanged.
+- Retain unused timeline assets and generator for history; do not introduce a replacement section without the user's choice.
+- Validation: confirmed no timeline asset references remain and the existing project rows remain. Verify exact README readback after updating main.

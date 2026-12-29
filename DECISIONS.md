@@ -353,3 +353,13 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Keep the hero, contribution snake and credit, 21 stack badges, portfolio/creative/email links, and compact Currently building section with native repository anchors. Do not add another replacement section.
 - Leave pinned repository settings and project repository READMEs unchanged; improving those can be a separate scoped task.
 - Validation: checked 21 stack badge references, both project rows and unchanged README prefix; verify exact published readback after an expected-head, non-force main update.
+
+
+## 2026-12-29 — Short hero introduction
+
+- User approved the proposed introduction beneath the name: “I’m an IT student building web systems, mobile apps, and game prototypes. I’m interested in making everyday tools simpler and interactions feel better.”
+- Add the exact two sentences as stationary Space Grotesk text within the hero. Keep the existing name, metadata, rotating roles, 21-second animation pacing and reduced-motion behavior.
+- Increase hero height to accommodate the introduction: two lines on desktop and four deliberately wrapped lines on mobile. Use the same neutral light/dark palette; add no section, slogan, decorative background or status widget.
+- Update scripts/build_hero.py and add new hero-intro.svg / hero-intro-mobile.svg paths so the README references freshly named assets. Update image alternative text with the introduction.
+- Preserve the rest of README, including the snake, 21 stack badges, main links and Currently building.
+- Validation: parsed both SVGs, confirmed text, preserved animation timing and reduced-motion CSS, and visually inspected desktop and mobile rendered proofs for wrapping and spacing. Verify exact published file readbacks after updating main with an expected-head check.

@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg" />
-  <img src="assets/hero.svg" width="100%" alt="Jake Cuenca — IT student at Asian College in Dumaguete, Philippines. Web and mobile development, game development, photography, and filmmaking." />
+  <source media="(max-width: 600px)" srcset="assets/hero-intro-mobile.svg" />
+  <img src="assets/hero-intro.svg" width="100%" alt="Jake Cuenca. I’m an IT student building web systems, mobile apps, and game prototypes. I’m interested in making everyday tools simpler and interactions feel better. Asian College, Dumaguete, Philippines." />
 </picture>
 
 <p align="center">

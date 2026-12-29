@@ -8,6 +8,7 @@ from matplotlib.font_manager import FontProperties
 ROOT=Path(__file__).resolve().parents[1]
 FONTS={
  'name':'/usr/share/fonts/truetype/artifacts/space-grotesk/SpaceGrotesk_700Bold.ttf',
+ 'body':'/usr/share/fonts/truetype/artifacts/space-grotesk/SpaceGrotesk_400Regular.ttf',
  'mono':'/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf',
 }
 def path_for(s,size,font):
@@ -27,8 +28,8 @@ def build(w,h,mobile=False):
  name_size=48 if mobile else 78
  role_size=17 if mobile else 25
  name_y=122 if mobile else 145
- role_y=168 if mobile else 203
- footer_y=220 if mobile else 268
+ role_y=264 if mobile else 259
+ footer_y=316 if mobile else 324
  meta_size=10 if mobile else 13
  css='''
 .paper{fill:#ffffff}.ink{fill:#1f2328}.muted{fill:#59636e}.line{fill:none;stroke:#d1d9e0}.caret{fill:#0969da}
@@ -45,6 +46,25 @@ def build(w,h,mobile=False):
  body+=f'<path d="M{pad} 47H{w-pad}" class="line"/>'
  title='Jake Cuenca'
  body+=label(title,(w-width(title,name_size,'name'))/2,name_y,name_size,'name')
+ intro=[
+  "I’m an IT student building web systems, mobile apps, and game prototypes.",
+  "I’m interested in making everyday tools simpler and interactions feel better.",
+ ]
+ intro_size=14 if mobile else 18
+ intro_y=158 if mobile else 186
+ for sentence in intro:
+  current=''
+  lines=[]
+  for word in sentence.split():
+   candidate=(current+' '+word).strip()
+   if current and width(candidate,intro_size,'body')>w-2*pad:
+    lines.append(current)
+    current=word
+   else:current=candidate
+  if current:lines.append(current)
+  for line in lines:
+   body+=label(line,(w-width(line,intro_size,'body'))/2,intro_y,intro_size,'body',cls='muted')
+   intro_y+=20 if mobile else 25
  roles=['web & mobile development','game development','photography & filmmaking']
  for i,s in enumerate(roles):
   delay=i*7
@@ -59,9 +79,9 @@ def build(w,h,mobile=False):
  body+=f'<path d="M{pad} {footer_y-23}H{w-pad}" class="line"/>'
  body+=label(footer,(w-width(footer,fsize))/2,footer_y,fsize,cls='muted')
  css+='''@media(prefers-reduced-motion:reduce){.role,[class^="type"],.caret{animation:none!important}.role0{opacity:1}.role1,.role2{opacity:0}[class^="type"]{clip-path:none}.caret{display:none}}'''
- return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc"><title id="title">Jake Cuenca</title><desc id="desc">IT student at Asian College in Dumaguete, Philippines. Web and mobile development, game development, photography, and filmmaking.</desc><style>{css}</style>{body}</svg>'
+ return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc"><title id="title">Jake Cuenca</title><desc id="desc">I’m an IT student building web systems, mobile apps, and game prototypes. I’m interested in making everyday tools simpler and interactions feel better. Studying at Asian College in Dumaguete, Philippines.</desc><style>{css}</style>{body}</svg>'
 if __name__=='__main__':
  (ROOT/'assets').mkdir(exist_ok=True)
- (ROOT/'assets/hero.svg').write_text(build(960,292))
- (ROOT/'assets/hero-mobile.svg').write_text(build(440,240,True))
+ (ROOT/'assets/hero-intro.svg').write_text(build(960,348))
+ (ROOT/'assets/hero-intro-mobile.svg').write_text(build(440,340,True))
  print('Built desktop and mobile hero SVGs.')

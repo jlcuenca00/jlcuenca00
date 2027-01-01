@@ -372,3 +372,11 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Generate an outlined Space Grotesk Résumé label on the same 24px canvas as the other footer labels; include the PDF format in accessible alt/title text.
 - Update scripts/build_text_links.py for regeneration. Preserve current project rows, hero, snake and 21 stack badges.
 - Validation: parsed the new SVG and checked the live PDF and footer anchor. Verify published content after the final branch update.
+
+
+## 2027-01-01 — Reserve stack badge layout space
+
+- Add intrinsic width attributes to all 21 technology images, keeping their existing 28px height.
+- Read each actual SVG width from the current repository instead of estimating label lengths. The rendered badge sizes, order, names, colors and documentation URLs stay the same.
+- Explicit image dimensions let browsers reserve the badge footprints while assets load, reducing layout movement in the stack section. Responsive image sizing still follows GitHub rendering.
+- Validation: matched exactly 21 badges to measured SVG dimensions and preserved every existing anchor. This is a markup improvement; no browser performance measurement is claimed.

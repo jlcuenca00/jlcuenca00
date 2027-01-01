@@ -389,3 +389,11 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Keep separators decorative with empty alt text and picture wrappers. The row can still wrap naturally on very narrow screens.
 - Add separator generation to scripts/build_text_links.py for consistent future output.
 - Validation: checked all three replacements and SVG geometry; retain the four original link labels and destinations, including the new résumé URL.
+
+
+## 2027-01-01 — Refresh profile maintenance instructions
+
+- SETUP.md still documented the old eight-icon stack, hero-intro-free dimensions and 15-second animation. Replace those stale instructions with the current active file map, 21-second hero, 21 badge assets, linked terminal rows and four-link footer.
+- Document targeted generator commands, local font prerequisites, résumé source ownership, intrinsic badge dimensions and compact separator geometry.
+- Retain accurate snake schedule/manual-refresh instructions and distinguish scheduled bot updates from the user's authored commits. Identify obsolete artwork and preview files without deleting them.
+- Validation: cross-checked instructions against the current generator sources, workflow and final README references. No workflow, token, repository visibility or project-content changes.

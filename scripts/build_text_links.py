@@ -25,6 +25,13 @@ def render(name,label,size=15,bold=False,italic=False,link=True):
  s=f'<svg xmlns="{NS}" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{escape(label,quote=True)}"><title>{escape(label)}</title><style>.label{{fill:{fg}}}@media(prefers-color-scheme:dark){{.label{{fill:{dark}}}}}</style><g class="label" transform="{transform}"><path d="{" ".join(parts)}"/></g></svg>'
  p=ROOT/'assets/text'/f'{name}.svg';p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s)
  return width
+
+def render_separator():
+ # A narrow canvas keeps four footer links compact without moving the dot baseline.
+ s='<svg xmlns="http://www.w3.org/2000/svg" width="12" height="24" viewBox="0 0 12 24" aria-hidden="true"><style>.dot{fill:#59636e}@media(prefers-color-scheme:dark){.dot{fill:#9ba6b2}}</style><circle cx="6" cy="12" r="1.5" class="dot"/></svg>'
+ p=ROOT/'assets/text/middle-dot-compact.svg';p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s)
+ return 12
+
 if __name__=='__main__':
  for args in [
   ('credit-prefix','generated with',12.5,False,True,False),
@@ -35,3 +42,6 @@ if __name__=='__main__':
   ('resume','Résumé',15,True,False,True),
  ]:
   print(args[0],render(*args))
+
+if __name__=='__main__':
+ print('middle-dot-compact',render_separator())

@@ -380,3 +380,12 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Read each actual SVG width from the current repository instead of estimating label lengths. The rendered badge sizes, order, names, colors and documentation URLs stay the same.
 - Explicit image dimensions let browsers reserve the badge footprints while assets load, reducing layout movement in the stack section. Responsive image sizing still follows GitHub rendering.
 - Validation: matched exactly 21 badges to measured SVG dimensions and preserved every existing anchor. This is a markup improvement; no browser performance measurement is claimed.
+
+
+## 2027-01-01 — Compact four-link footer spacing
+
+- The résumé makes the footer four links wide. Replace the three 24px separator canvases with 12px canvases while retaining a 24px height.
+- Keep each middle dot at the vertical center (y=12), with the same 1.5px radius and neutral light/dark colors. This reduces separator space by 36px without shrinking or restyling the link labels.
+- Keep separators decorative with empty alt text and picture wrappers. The row can still wrap naturally on very narrow screens.
+- Add separator generation to scripts/build_text_links.py for consistent future output.
+- Validation: checked all three replacements and SVG geometry; retain the four original link labels and destinations, including the new résumé URL.

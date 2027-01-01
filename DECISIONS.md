@@ -363,3 +363,12 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Update scripts/build_hero.py and add new hero-intro.svg / hero-intro-mobile.svg paths so the README references freshly named assets. Update image alternative text with the introduction.
 - Preserve the rest of README, including the snake, 21 stack badges, main links and Currently building.
 - Validation: parsed both SVGs, confirmed text, preserved animation timing and reduced-motion CSS, and visually inspected desktop and mobile rendered proofs for wrapping and spacing. Verify exact published file readbacks after updating main with an expected-head check.
+
+
+## 2027-01-01 — Résumé link in the profile footer
+
+- Add a native link to the existing public résumé at https://jlcuenca00.github.io/developer/resume.pdf beside the portfolio link.
+- Verified the portfolio repository contains developer/resume.pdf and the live URL returns HTTP 200 with a PDF signature. Do not copy or publish a new résumé file.
+- Generate an outlined Space Grotesk Résumé label on the same 24px canvas as the other footer labels; include the PDF format in accessible alt/title text.
+- Update scripts/build_text_links.py for regeneration. Preserve current project rows, hero, snake and 21 stack badges.
+- Validation: parsed the new SVG and checked the live PDF and footer anchor. Verify published content after the final branch update.

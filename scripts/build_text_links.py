@@ -32,5 +32,6 @@ if __name__=='__main__':
   ('portfolio','Portfolio',15,True,False,True),
   ('creative','Photos & films',15,True,False,True),
   ('email','Email',15,True,False,True),
+  ('resume','Résumé',15,True,False,True),
  ]:
   print(args[0],render(*args))

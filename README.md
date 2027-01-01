@@ -36,6 +36,8 @@
 <p align="center">
   <a href="https://jlcuenca00.github.io" title="My development and creative portfolio"><img src="assets/text/portfolio.svg" width="68" height="24" alt="Portfolio" /></a>
   <picture><img src="assets/text/middle-dot.svg" width="24" height="24" alt="" aria-hidden="true" /></picture>
+  <a href="https://jlcuenca00.github.io/developer/resume.pdf" title="Read my résumé (PDF)"><img src="assets/text/resume.svg" width="61" height="24" alt="Résumé (PDF)" /></a>
+  <picture><img src="assets/text/middle-dot.svg" width="24" height="24" alt="" aria-hidden="true" /></picture>
   <a href="https://jlcuenca00.github.io/photography/" title="My photography and films"><img src="assets/text/creative.svg" width="107" height="24" alt="Photos &amp; films" /></a>
   <picture><img src="assets/text/middle-dot.svg" width="24" height="24" alt="" aria-hidden="true" /></picture>
   <a href="mailto:cuencajakekevin@gmail.com" title="Email Jake"><img src="assets/text/email.svg" width="41" height="24" alt="Email" /></a>

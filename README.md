@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <img src="assets/github-user-contribution.svg" width="100%" alt="Animated snake moving through a contribution-style grid." />
+  <img src="assets/github-user-contribution.svg" width="100%" alt="Animated snake tracing my GitHub contribution calendar." />
   <br />
   <em>generated with <a href="https://github.com/Platane/snk">Platane/snk</a></em>
 </p>

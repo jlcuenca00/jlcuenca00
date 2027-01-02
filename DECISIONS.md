@@ -397,3 +397,8 @@ GitHub's rendering pipeline removes inline styles and script tags: https://githu
 - Document targeted generator commands, local font prerequisites, résumé source ownership, intrinsic badge dimensions and compact separator geometry.
 - Retain accurate snake schedule/manual-refresh instructions and distinguish scheduled bot updates from the user's authored commits. Identify obsolete artwork and preview files without deleting them.
 - Validation: cross-checked instructions against the current generator sources, workflow and final README references. No workflow, token, repository visibility or project-content changes.
+
+
+## 2027-01-03 — Clarify contribution animation alt text
+
+Describe the snake as a visualization of the GitHub contribution calendar in its alt text.

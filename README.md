@@ -1,3 +1,4 @@
+<!-- Profile hero -->
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-intro-mobile.svg" />
   <img src="assets/hero-intro.svg" width="100%" alt="Jake Cuenca. I’m an IT student building web systems, mobile apps, and game prototypes. I’m interested in making everyday tools simpler and interactions feel better. Asian College, Dumaguete, Philippines." />
@@ -46,6 +47,7 @@
 
 <br />
 
+<!-- Currently building -->
 <table width="100%">
   <tr><td><picture><source media="(max-width: 600px)" srcset="assets/building/terminal-header-mobile.svg" /><img src="assets/building/terminal-header.svg" width="100%" alt="Currently building" /></picture></td></tr>
   <tr><td><a href="https://github.com/jlcuenca00/budget-tracker" title="Open budget-tracker"><picture><source media="(max-width: 600px)" srcset="assets/building/terminal-budget-tracker-mobile.svg" /><img src="assets/building/terminal-budget-tracker.svg" width="100%" alt="budget-tracker — beta. Quick expenses and multiple wallets, offline on Android." /></picture></a></td></tr>

@@ -407,3 +407,8 @@ Describe the snake as a visualization of the GitHub contribution calendar in its
 ## 2027-01-03 — Consolidate footer generator entry point
 
 Generate the footer labels and separator from a single script entry point.
+
+
+## 2027-01-03 — Add source markers for profile sections
+
+Mark the hero and current work in README source so they are easier to find when editing.

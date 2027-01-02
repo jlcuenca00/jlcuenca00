@@ -9,7 +9,7 @@
   <br />
   <em>generated with <a href="https://github.com/Platane/snk">Platane/snk</a></em>
 </p>
-
+ 
 <p align="center">
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5 — official documentation"><img src="assets/stack-badges/html.svg" width="84" height="28" alt="HTML5" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS — official documentation"><img src="assets/stack-badges/css.svg" width="66" height="28" alt="CSS" /></a>

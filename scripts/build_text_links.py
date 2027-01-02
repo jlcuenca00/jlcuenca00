@@ -43,5 +43,4 @@ if __name__=='__main__':
  ]:
   print(args[0],render(*args))
 
-if __name__=='__main__':
  print('middle-dot-compact',render_separator())

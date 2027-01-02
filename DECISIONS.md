@@ -412,3 +412,8 @@ Generate the footer labels and separator from a single script entry point.
 ## 2027-01-03 — Add source markers for profile sections
 
 Mark the hero and current work in README source so they are easier to find when editing.
+
+
+## 2027-01-03 — Clarify project link descriptions
+
+Give the two project links descriptive tooltips that identify the app and game.
